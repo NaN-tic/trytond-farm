@@ -627,6 +627,22 @@ class SpecieFarmLine(ModelSQL, ModelView):
                 'farm.specie_farm_unique'),
             ]
 
+    def get_rec_name(self, name):
+        parts = []
+        if self.specie:
+            parts.append(self.specie.rec_name)
+        if self.farm:
+            parts.append(self.farm.rec_name)
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        operator = 'AND' if clause[1].startswith(('!', 'not ')) else 'OR'
+        return [operator,
+            ('specie.rec_name', *clause[1:]),
+            ('farm.rec_name', *clause[1:]),
+            ]
+
 
 class SpecieModel(ModelSQL):
     'Specie - Model'
