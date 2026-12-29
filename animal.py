@@ -1200,6 +1200,18 @@ class EventUnion(UnionMixin, ModelSQL, ModelView):
             'farm.weaning.event']
         return res + models
 
+    def get_rec_name(self, name):
+        parts = []
+        if self.timestamp is not None:
+            parts.append(str(self.timestamp))
+        if self.animal:
+            parts.append(self.animal.rec_name)
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        return [('animal.rec_name', *clause[1:])]
+
 
 class ChangeCycleObservationStart(ModelView):
     'Sets the value of the observation field of a cycle'
