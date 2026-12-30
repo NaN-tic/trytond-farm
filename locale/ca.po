@@ -12,15 +12,15 @@ msgstr "Grup"
 
 msgctxt "field:farm.abort.event,animal_type:"
 msgid "Animal Type"
-msgstr "Tipus animal"
+msgstr "Tipus d'animal"
 
 msgctxt "field:farm.abort.event,create_date:"
 msgid "Create Date"
-msgstr "Data creació"
+msgstr "Data de creació"
 
 msgctxt "field:farm.abort.event,create_uid:"
 msgid "Create User"
-msgstr "Usuari creació"
+msgstr "Usuari de creació"
 
 msgctxt "field:farm.abort.event,employee:"
 msgid "Employee"
@@ -32,7 +32,7 @@ msgstr "Granja"
 
 msgctxt "field:farm.abort.event,female_cycle:"
 msgid "Female Cycle"
-msgstr "Cicle de femella"
+msgstr "Cicle de la femella"
 
 msgctxt "field:farm.abort.event,id:"
 msgid "ID"
@@ -68,31 +68,31 @@ msgstr "Estat"
 
 msgctxt "field:farm.abort.event,timestamp:"
 msgid "Date & Time"
-msgstr ""
+msgstr "Data i hora"
 
 msgctxt "field:farm.abort.event,write_date:"
 msgid "Write Date"
-msgstr "Data modificació"
+msgstr "Data de modificació"
 
 msgctxt "field:farm.abort.event,write_uid:"
 msgid "Write User"
-msgstr "Usuari modificació"
+msgstr "Usuari de modificació"
 
 msgctxt "field:farm.abort.event-farm.animal.female_cycle,create_date:"
 msgid "Create Date"
-msgstr "Data creació"
+msgstr "Data de creació"
 
 msgctxt "field:farm.abort.event-farm.animal.female_cycle,create_uid:"
 msgid "Create User"
-msgstr "Usuari creació"
+msgstr "Usuari de creació"
 
 msgctxt "field:farm.abort.event-farm.animal.female_cycle,cycle:"
 msgid "Female Cycle"
-msgstr "Cicle de femella"
+msgstr "Cicle de la femella"
 
 msgctxt "field:farm.abort.event-farm.animal.female_cycle,event:"
 msgid "Abort Event"
-msgstr ""
+msgstr "Esdeveniment d'avortament"
 
 msgctxt "field:farm.abort.event-farm.animal.female_cycle,id:"
 msgid "ID"
@@ -104,11 +104,11 @@ msgstr "Nom"
 
 msgctxt "field:farm.abort.event-farm.animal.female_cycle,write_date:"
 msgid "Write Date"
-msgstr "Data modificació"
+msgstr "Data de modificació"
 
 msgctxt "field:farm.abort.event-farm.animal.female_cycle,write_uid:"
 msgid "Write User"
-msgstr "Usuari modificació"
+msgstr "Usuari de modificació"
 
 msgctxt "field:farm.animal,active:"
 msgid "Active"
@@ -116,11 +116,11 @@ msgstr "Actiu"
 
 msgctxt "field:farm.animal,arrival_date:"
 msgid "Arrival Date"
-msgstr "Data arrivada"
+msgstr "Data d'arribada"
 
 msgctxt "field:farm.animal,birthdate:"
 msgid "Birthdate"
-msgstr "Data naixement"
+msgstr "Data de naixement"
 
 msgctxt "field:farm.animal,breed:"
 msgid "Breed"
@@ -128,15 +128,15 @@ msgstr "Raça"
 
 msgctxt "field:farm.animal,consumed_feed:"
 msgid "Consumed Feed (Kg)"
-msgstr ""
+msgstr "Pinso consumit (kg)"
 
 msgctxt "field:farm.animal,create_date:"
 msgid "Create Date"
-msgstr "Data creació"
+msgstr "Data de creació"
 
 msgctxt "field:farm.animal,create_uid:"
 msgid "Create User"
-msgstr "Usuari creació"
+msgstr "Usuari de creació"
 
 msgctxt "field:farm.animal,current_cycle:"
 msgid "Current Cycle"
@@ -144,11 +144,11 @@ msgstr "Cicle actual"
 
 msgctxt "field:farm.animal,current_cycle_state:"
 msgid "Current Cycle State"
-msgstr ""
+msgstr "Estat del cicle actual"
 
 msgctxt "field:farm.animal,current_weight:"
 msgid "Current Weight"
-msgstr ""
+msgstr "Pes actual"
 
 msgctxt "field:farm.animal,cycles:"
 msgid "Cycles"
@@ -156,15 +156,15 @@ msgstr "Cicles"
 
 msgctxt "field:farm.animal,days_from_farrowing:"
 msgid "Unpregnant Days"
-msgstr ""
+msgstr "Dies des de l'últim part"
 
 msgctxt "field:farm.animal,days_from_insemination:"
 msgid "Inseminated Days"
-msgstr "Dies inseminada"
+msgstr "Dies des de l'última inseminació"
 
 msgctxt "field:farm.animal,extractions:"
 msgid "Semen Extractions"
-msgstr "Semen Extractions"
+msgstr "Extraccions de semen"
 
 msgctxt "field:farm.animal,farm:"
 msgid "Current Farm"
@@ -172,15 +172,15 @@ msgstr "Granja actual"
 
 msgctxt "field:farm.animal,farrowing_group:"
 msgid "Farrowing Group"
-msgstr ""
+msgstr "Grup de cries del part"
 
 msgctxt "field:farm.animal,feed_unit_digits:"
 msgid "Feed Unit Digits"
-msgstr ""
+msgstr "Decimals de la unitat de pinso"
 
 msgctxt "field:farm.animal,first_mating:"
 msgid "First Mating"
-msgstr ""
+msgstr "Primera inseminació"
 
 msgctxt "field:farm.animal,id:"
 msgid "ID"
@@ -188,7 +188,7 @@ msgstr "ID"
 
 msgctxt "field:farm.animal,initial_location:"
 msgid "Initial Location"
-msgstr "Initial Location"
+msgstr "Ubicació inicial"
 
 msgctxt "field:farm.animal,last_extraction:"
 msgid "Last Extraction"
@@ -196,7 +196,7 @@ msgstr "Última extracció"
 
 msgctxt "field:farm.animal,last_produced_group:"
 msgid "Last Produced Group"
-msgstr "Last Produced Group"
+msgstr "Últim grup produït"
 
 msgctxt "field:farm.animal,location:"
 msgid "Current Location"
@@ -220,11 +220,11 @@ msgstr "Origen"
 
 msgctxt "field:farm.animal,purchase_shipment:"
 msgid "Purchase Shipment"
-msgstr ""
+msgstr "Albarà de compra"
 
 msgctxt "field:farm.animal,purpose:"
 msgid "Purpose"
-msgstr ""
+msgstr "Propòsit"
 
 msgctxt "field:farm.animal,rec_name:"
 msgid "Name"
@@ -232,11 +232,11 @@ msgstr "Nom"
 
 msgctxt "field:farm.animal,removal_date:"
 msgid "Removal Date"
-msgstr "Data eliminació"
+msgstr "Data de baixa"
 
 msgctxt "field:farm.animal,removal_reason:"
 msgid "Removal Reason"
-msgstr ""
+msgstr "Motiu de baixa"
 
 msgctxt "field:farm.animal,sex:"
 msgid "Sex"
@@ -260,15 +260,15 @@ msgstr "Tipus"
 
 msgctxt "field:farm.animal,weights:"
 msgid "Weight Records"
-msgstr ""
+msgstr "Registres de pes"
 
 msgctxt "field:farm.animal,write_date:"
 msgid "Write Date"
-msgstr "Data modificació"
+msgstr "Data de modificació"
 
 msgctxt "field:farm.animal,write_uid:"
 msgid "Write User"
-msgstr "Usuari modificació"
+msgstr "Usuari de modificació"
 
 msgctxt "field:farm.animal-farm.tag,animal:"
 msgid "Animal"
@@ -276,11 +276,11 @@ msgstr "Animal"
 
 msgctxt "field:farm.animal-farm.tag,create_date:"
 msgid "Create Date"
-msgstr "Data creació"
+msgstr "Data de creació"
 
 msgctxt "field:farm.animal-farm.tag,create_uid:"
 msgid "Create User"
-msgstr "Usuari creació"
+msgstr "Usuari de creació"
 
 msgctxt "field:farm.animal-farm.tag,id:"
 msgid "ID"
@@ -296,15 +296,15 @@ msgstr "Etiqueta"
 
 msgctxt "field:farm.animal-farm.tag,write_date:"
 msgid "Write Date"
-msgstr "Data modificació"
+msgstr "Data de modificació"
 
 msgctxt "field:farm.animal-farm.tag,write_uid:"
 msgid "Write User"
-msgstr "Usuari modificació"
+msgstr "Usuari de modificació"
 
 msgctxt "field:farm.animal.female_cycle,abort_event:"
 msgid "Abort"
-msgstr ""
+msgstr "Avortament"
 
 msgctxt "field:farm.animal.female_cycle,animal:"
 msgid "Female"
@@ -312,20 +312,20 @@ msgstr "Femella"
 
 msgctxt "field:farm.animal.female_cycle,create_date:"
 msgid "Create Date"
-msgstr "Data creació"
+msgstr "Data de creació"
 
 msgctxt "field:farm.animal.female_cycle,create_uid:"
 msgid "Create User"
-msgstr "Usuari creació"
+msgstr "Usuari de creació"
 
 msgctxt "field:farm.animal.female_cycle,days_between_farrowing_weaning:"
 msgid "Lactating Days"
-msgstr "Dies lactància"
+msgstr "Dies de lactància"
 
 msgctxt ""
 "field:farm.animal.female_cycle,days_between_weaning_and_insemination:"
 msgid "Unmated Days"
-msgstr ""
+msgstr "Dies entre el deslletament i la primera inseminació"
 
 msgctxt "field:farm.animal.female_cycle,dead:"
 msgid "Dead"
@@ -333,7 +333,7 @@ msgstr "Morts"
 
 msgctxt "field:farm.animal.female_cycle,diagnosis_events:"
 msgid "Diagnosis"
-msgstr ""
+msgstr "Diagnòstic"
 
 msgctxt "field:farm.animal.female_cycle,farrowing_event:"
 msgid "Farrowing"
@@ -353,7 +353,7 @@ msgstr "Identificador"
 
 msgctxt "field:farm.animal.female_cycle,insemination_events:"
 msgid "Inseminations"
-msgstr "Insemination Events"
+msgstr "Inseminacions"
 
 msgctxt "field:farm.animal.female_cycle,live:"
 msgid "Live"
@@ -361,11 +361,11 @@ msgstr "Vius"
 
 msgctxt "field:farm.animal.female_cycle,ordination_date:"
 msgid "Date for ordination"
-msgstr ""
+msgstr "Data d'ordenació"
 
 msgctxt "field:farm.animal.female_cycle,pregnant:"
 msgid "Pregnant"
-msgstr "Embarasada"
+msgstr "Prenyada"
 
 msgctxt "field:farm.animal.female_cycle,rec_name:"
 msgid "Name"
@@ -373,11 +373,11 @@ msgstr "Nom"
 
 msgctxt "field:farm.animal.female_cycle,removed:"
 msgid "Removed Quantity"
-msgstr ""
+msgstr "Nombre d'animals donats de baixa"
 
 msgctxt "field:farm.animal.female_cycle,sequence:"
 msgid "Num. cycle"
-msgstr ""
+msgstr "Número de cicle"
 
 msgctxt "field:farm.animal.female_cycle,state:"
 msgid "State"
@@ -385,19 +385,19 @@ msgstr "Estat"
 
 msgctxt "field:farm.animal.female_cycle,weaned:"
 msgid "Weaned Quantity"
-msgstr ""
+msgstr "Nombre d'animals deslletats"
 
 msgctxt "field:farm.animal.female_cycle,weaning_event:"
 msgid "Weaning"
-msgstr ""
+msgstr "Deslletament"
 
 msgctxt "field:farm.animal.female_cycle,write_date:"
 msgid "Write Date"
-msgstr "Data modificació"
+msgstr "Data de modificació"
 
 msgctxt "field:farm.animal.female_cycle,write_uid:"
 msgid "Write User"
-msgstr "Usuari modificació"
+msgstr "Usuari de modificació"
 
 msgctxt "field:farm.animal.group,active:"
 msgid "Active"
@@ -405,7 +405,7 @@ msgstr "Actiu"
 
 msgctxt "field:farm.animal.group,arrival_date:"
 msgid "Arrival Date"
-msgstr "Data arrivada"
+msgstr "Data d'arribada"
 
 msgctxt "field:farm.animal.group,breed:"
 msgid "Breed"
@@ -413,27 +413,27 @@ msgstr "Raça"
 
 msgctxt "field:farm.animal.group,consumed_feed:"
 msgid "Consumed Feed per Animal (Kg)"
-msgstr ""
+msgstr "Pinso consumit per animal (kg)"
 
 msgctxt "field:farm.animal.group,create_date:"
 msgid "Create Date"
-msgstr "Data creació"
+msgstr "Data de creació"
 
 msgctxt "field:farm.animal.group,create_uid:"
 msgid "Create User"
-msgstr "Usuari creació"
+msgstr "Usuari de creació"
 
 msgctxt "field:farm.animal.group,current_weight:"
 msgid "Current Weight"
-msgstr ""
+msgstr "Pes actual"
 
 msgctxt "field:farm.animal.group,farms:"
 msgid "Current Farms"
-msgstr ""
+msgstr "Granges actuals"
 
 msgctxt "field:farm.animal.group,feed_unit_digits:"
 msgid "Feed Unit Digits"
-msgstr ""
+msgstr "Decimals de la unitat de pinso"
 
 msgctxt "field:farm.animal.group,id:"
 msgid "ID"
@@ -441,15 +441,15 @@ msgstr "Identificador"
 
 msgctxt "field:farm.animal.group,initial_location:"
 msgid "Initial Location"
-msgstr ""
+msgstr "Ubicació inicial"
 
 msgctxt "field:farm.animal.group,initial_quantity:"
 msgid "Initial Quantity"
-msgstr ""
+msgstr "Quantitat inicial"
 
 msgctxt "field:farm.animal.group,locations:"
 msgid "Current Locations"
-msgstr "Ubicacions actual"
+msgstr "Ubicacions actuals"
 
 msgctxt "field:farm.animal.group,lot:"
 msgid "Lot"
@@ -469,7 +469,7 @@ msgstr "Origen"
 
 msgctxt "field:farm.animal.group,purchase_shipment:"
 msgid "Purchase Shipment"
-msgstr ""
+msgstr "Albarà de compra"
 
 msgctxt "field:farm.animal.group,quantity:"
 msgid "Quantity"
@@ -481,7 +481,7 @@ msgstr "Nom"
 
 msgctxt "field:farm.animal.group,removal_date:"
 msgid "Removal Date"
-msgstr "Data eliminació"
+msgstr "Data de baixa"
 
 msgctxt "field:farm.animal.group,specie:"
 msgid "Specie"
@@ -493,23 +493,23 @@ msgstr "Etiquetes"
 
 msgctxt "field:farm.animal.group,weights:"
 msgid "Weight Records"
-msgstr ""
+msgstr "Registres de pes"
 
 msgctxt "field:farm.animal.group,write_date:"
 msgid "Write Date"
-msgstr "Data modificació"
+msgstr "Data de modificació"
 
 msgctxt "field:farm.animal.group,write_uid:"
 msgid "Write User"
-msgstr "Usuari modificació"
+msgstr "Usuari de modificació"
 
 msgctxt "field:farm.animal.group-farm.tag,create_date:"
 msgid "Create Date"
-msgstr "Data creació"
+msgstr "Data de creació"
 
 msgctxt "field:farm.animal.group-farm.tag,create_uid:"
 msgid "Create User"
-msgstr "Usuari creació"
+msgstr "Usuari de creació"
 
 msgctxt "field:farm.animal.group-farm.tag,group:"
 msgid "Group"
@@ -529,19 +529,19 @@ msgstr "Etiqueta"
 
 msgctxt "field:farm.animal.group-farm.tag,write_date:"
 msgid "Write Date"
-msgstr "Data modificació"
+msgstr "Data de modificació"
 
 msgctxt "field:farm.animal.group-farm.tag,write_uid:"
 msgid "Write User"
-msgstr "Usuari modificació"
+msgstr "Usuari de modificació"
 
 msgctxt "field:farm.animal.group.weight,create_date:"
 msgid "Create Date"
-msgstr "Data creació"
+msgstr "Data de creació"
 
 msgctxt "field:farm.animal.group.weight,create_uid:"
 msgid "Create User"
-msgstr "Usuari creació"
+msgstr "Usuari de creació"
 
 msgctxt "field:farm.animal.group.weight,group:"
 msgid "Group"
@@ -553,7 +553,7 @@ msgstr "Identificador"
 
 msgctxt "field:farm.animal.group.weight,quantity:"
 msgid "Number of individuals"
-msgstr ""
+msgstr "Nombre d'individus"
 
 msgctxt "field:farm.animal.group.weight,rec_name:"
 msgid "Name"
@@ -561,11 +561,11 @@ msgstr "Nom"
 
 msgctxt "field:farm.animal.group.weight,timestamp:"
 msgid "Date & Time"
-msgstr ""
+msgstr "Data i hora"
 
 msgctxt "field:farm.animal.group.weight,unit_digits:"
 msgid "Unit Digits"
-msgstr "Dígits de la unitat"
+msgstr "Decimals de la unitat"
 
 msgctxt "field:farm.animal.group.weight,uom:"
 msgid "UoM"
@@ -577,11 +577,11 @@ msgstr "Pes"
 
 msgctxt "field:farm.animal.group.weight,write_date:"
 msgid "Write Date"
-msgstr "Data modificació"
+msgstr "Data de modificació"
 
 msgctxt "field:farm.animal.group.weight,write_uid:"
 msgid "Write User"
-msgstr "Usuari modificació"
+msgstr "Usuari de modificació"
 
 msgctxt "field:farm.animal.weight,animal:"
 msgid "Animal"
@@ -589,11 +589,11 @@ msgstr "Animal"
 
 msgctxt "field:farm.animal.weight,create_date:"
 msgid "Create Date"
-msgstr "Data creació"
+msgstr "Data de creació"
 
 msgctxt "field:farm.animal.weight,create_uid:"
 msgid "Create User"
-msgstr "Usuari creació"
+msgstr "Usuari de creació"
 
 msgctxt "field:farm.animal.weight,id:"
 msgid "ID"
@@ -605,11 +605,11 @@ msgstr "Nom"
 
 msgctxt "field:farm.animal.weight,timestamp:"
 msgid "Date & Time"
-msgstr ""
+msgstr "Data i hora"
 
 msgctxt "field:farm.animal.weight,unit_digits:"
 msgid "Unit Digits"
-msgstr "Dígits de la unitat"
+msgstr "Decimals de la unitat"
 
 msgctxt "field:farm.animal.weight,uom:"
 msgid "UoM"
@@ -621,23 +621,23 @@ msgstr "Pes"
 
 msgctxt "field:farm.animal.weight,write_date:"
 msgid "Write Date"
-msgstr "Data modificació"
+msgstr "Data de modificació"
 
 msgctxt "field:farm.animal.weight,write_uid:"
 msgid "Write User"
-msgstr "Usuari modificació"
+msgstr "Usuari de modificació"
 
 msgctxt "field:farm.create_female.line,abort:"
 msgid "Aborted?"
-msgstr "Abortat?"
+msgstr "Ha avortat?"
 
 msgctxt "field:farm.create_female.line,abort_date:"
 msgid "Abort Date"
-msgstr ""
+msgstr "Data de l'avortament"
 
 msgctxt "field:farm.create_female.line,farrowing_date:"
 msgid "Farrowing Date"
-msgstr "Data part"
+msgstr "Data del part"
 
 msgctxt "field:farm.create_female.line,fostered:"
 msgid "Fostered"
@@ -649,7 +649,7 @@ msgstr "Identificador"
 
 msgctxt "field:farm.create_female.line,insemination_date:"
 msgid "Insemination Date"
-msgstr "Data inseminació"
+msgstr "Data de la inseminació"
 
 msgctxt "field:farm.create_female.line,live:"
 msgid "Live"
@@ -661,7 +661,7 @@ msgstr "Momificats"
 
 msgctxt "field:farm.create_female.line,second_insemination_date:"
 msgid "Second Insemination Date"
-msgstr "Data segona inseminació"
+msgstr "Data de la segona inseminació"
 
 msgctxt "field:farm.create_female.line,start:"
 msgid "Start"
@@ -669,31 +669,31 @@ msgstr "Inici"
 
 msgctxt "field:farm.create_female.line,stillborn:"
 msgid "Stillborn"
-msgstr ""
+msgstr "Nascuts morts"
 
 msgctxt "field:farm.create_female.line,third_insemination_date:"
 msgid "Third Insemination Date"
-msgstr "Data tercera inseminació"
+msgstr "Data de la tercera inseminació"
 
 msgctxt "field:farm.create_female.line,to_weaning_quantity:"
 msgid "To Weaning Quantity"
-msgstr ""
+msgstr "Nombre d'animals per deslletar"
 
 msgctxt "field:farm.create_female.line,weaned_quantity:"
 msgid "Weaned Quantity"
-msgstr ""
+msgstr "Nombre d'animals deslletats"
 
 msgctxt "field:farm.create_female.line,weaning_date:"
 msgid "Weaning Date"
-msgstr ""
+msgstr "Data del deslletament"
 
 msgctxt "field:farm.create_female.start,arrival_date:"
 msgid "Arrival Date"
-msgstr "Data arrivada"
+msgstr "Data d'arribada"
 
 msgctxt "field:farm.create_female.start,birthdate:"
 msgid "Birthdate"
-msgstr "Data naixement"
+msgstr "Data de naixement"
 
 msgctxt "field:farm.create_female.start,breed:"
 msgid "Breed"
@@ -737,15 +737,15 @@ msgstr "Grup"
 
 msgctxt "field:farm.event,animal_type:"
 msgid "Animal Type"
-msgstr "Tipus animal"
+msgstr "Tipus d'animal"
 
 msgctxt "field:farm.event,create_date:"
 msgid "Create Date"
-msgstr "Data creació"
+msgstr "Data de creació"
 
 msgctxt "field:farm.event,create_uid:"
 msgid "Create User"
-msgstr "Usuari creació"
+msgstr "Usuari de creació"
 
 msgctxt "field:farm.event,employee:"
 msgid "Employee"
@@ -785,15 +785,15 @@ msgstr "Estat"
 
 msgctxt "field:farm.event,timestamp:"
 msgid "Date & Time"
-msgstr ""
+msgstr "Data i hora"
 
 msgctxt "field:farm.event,write_date:"
 msgid "Write Date"
-msgstr "Data modificació"
+msgstr "Data de modificació"
 
 msgctxt "field:farm.event,write_uid:"
 msgid "Write User"
-msgstr "Usuari modificació"
+msgstr "Usuari de modificació"
 
 msgctxt "field:farm.event.order,abort_events:"
 msgid "Abort Events"
@@ -801,15 +801,15 @@ msgstr "Avortaments"
 
 msgctxt "field:farm.event.order,animal_type:"
 msgid "Animal Type"
-msgstr "Tipus animal"
+msgstr "Tipus d'animal"
 
 msgctxt "field:farm.event.order,create_date:"
 msgid "Create Date"
-msgstr "Data creació"
+msgstr "Data de creació"
 
 msgctxt "field:farm.event.order,create_uid:"
 msgid "Create User"
-msgstr "Usuari creació"
+msgstr "Usuari de creació"
 
 msgctxt "field:farm.event.order,employee:"
 msgid "Employee"
@@ -817,7 +817,7 @@ msgstr "Empleat"
 
 msgctxt "field:farm.event.order,event_type:"
 msgid "Event Type"
-msgstr ""
+msgstr "Tipus d'esdeveniment"
 
 msgctxt "field:farm.event.order,farm:"
 msgid "Farm"
@@ -837,11 +837,11 @@ msgstr "Identificador"
 
 msgctxt "field:farm.event.order,insemination_events:"
 msgid "Inseminations"
-msgstr "Insemination Events"
+msgstr "Inseminacions"
 
 msgctxt "field:farm.event.order,medication_events:"
 msgid "Medications"
-msgstr "Medication Events"
+msgstr "Medicacions"
 
 msgctxt "field:farm.event.order,name:"
 msgid "Reference"
@@ -849,7 +849,7 @@ msgstr "Referència"
 
 msgctxt "field:farm.event.order,pregnancy_diagnosis_events:"
 msgid "Pregnancy Diagnosis"
-msgstr "Pregnancy Diagnosis Events"
+msgstr "Diagnòstics de gestació"
 
 msgctxt "field:farm.event.order,rec_name:"
 msgid "Name"
@@ -861,19 +861,19 @@ msgstr "Espècie"
 
 msgctxt "field:farm.event.order,timestamp:"
 msgid "Date & Time"
-msgstr ""
+msgstr "Data i hora"
 
 msgctxt "field:farm.event.order,weaning_events:"
 msgid "Weanings"
-msgstr "Weaning Events"
+msgstr "Deslletaments"
 
 msgctxt "field:farm.event.order,write_date:"
 msgid "Write Date"
-msgstr "Data modificació"
+msgstr "Data de modificació"
 
 msgctxt "field:farm.event.order,write_uid:"
 msgid "Write User"
-msgstr "Usuari modificació"
+msgstr "Usuari de modificació"
 
 msgctxt "field:farm.farrowing.event,animal:"
 msgid "Animal"
@@ -885,15 +885,15 @@ msgstr "Grup"
 
 msgctxt "field:farm.farrowing.event,animal_type:"
 msgid "Animal Type"
-msgstr "Tipus animal"
+msgstr "Tipus d'animal"
 
 msgctxt "field:farm.farrowing.event,create_date:"
 msgid "Create Date"
-msgstr "Data creació"
+msgstr "Data de creació"
 
 msgctxt "field:farm.farrowing.event,create_uid:"
 msgid "Create User"
-msgstr "Usuari creació"
+msgstr "Usuari de creació"
 
 msgctxt "field:farm.farrowing.event,dead:"
 msgid "Dead"
@@ -909,7 +909,7 @@ msgstr "Granja"
 
 msgctxt "field:farm.farrowing.event,female_cycle:"
 msgid "Female Cycle"
-msgstr "Cicle de femella"
+msgstr "Cicle de la femella"
 
 msgctxt "field:farm.farrowing.event,id:"
 msgid "ID"
@@ -929,7 +929,7 @@ msgstr "Lot"
 
 msgctxt "field:farm.farrowing.event,move:"
 msgid "Stock Move"
-msgstr "Moviment d'existències"
+msgstr "Moviment d'estoc"
 
 msgctxt "field:farm.farrowing.event,mummified:"
 msgid "Mummified"
@@ -949,7 +949,7 @@ msgstr "Problema"
 
 msgctxt "field:farm.farrowing.event,produced_group:"
 msgid "Produced Group"
-msgstr ""
+msgstr "Grup produït"
 
 msgctxt "field:farm.farrowing.event,rec_name:"
 msgid "Name"
@@ -965,35 +965,35 @@ msgstr "Estat"
 
 msgctxt "field:farm.farrowing.event,stillborn:"
 msgid "Stillborn"
-msgstr ""
+msgstr "Nascuts morts"
 
 msgctxt "field:farm.farrowing.event,timestamp:"
 msgid "Date & Time"
-msgstr ""
+msgstr "Data i hora"
 
 msgctxt "field:farm.farrowing.event,write_date:"
 msgid "Write Date"
-msgstr "Data modificació"
+msgstr "Data de modificació"
 
 msgctxt "field:farm.farrowing.event,write_uid:"
 msgid "Write User"
-msgstr "Usuari modificació"
+msgstr "Usuari de modificació"
 
 msgctxt "field:farm.farrowing.event-farm.animal.female_cycle,create_date:"
 msgid "Create Date"
-msgstr "Data creació"
+msgstr "Data de creació"
 
 msgctxt "field:farm.farrowing.event-farm.animal.female_cycle,create_uid:"
 msgid "Create User"
-msgstr "Usuari creació"
+msgstr "Usuari de creació"
 
 msgctxt "field:farm.farrowing.event-farm.animal.female_cycle,cycle:"
 msgid "Female Cycle"
-msgstr "Cicle de femella"
+msgstr "Cicle de la femella"
 
 msgctxt "field:farm.farrowing.event-farm.animal.female_cycle,event:"
 msgid "Farrowing Event"
-msgstr "Event de part"
+msgstr "Esdeveniment de part"
 
 msgctxt "field:farm.farrowing.event-farm.animal.female_cycle,id:"
 msgid "ID"
@@ -1005,11 +1005,11 @@ msgstr "Nom"
 
 msgctxt "field:farm.farrowing.event-farm.animal.female_cycle,write_date:"
 msgid "Write Date"
-msgstr "Data modificació"
+msgstr "Data de modificació"
 
 msgctxt "field:farm.farrowing.event-farm.animal.female_cycle,write_uid:"
 msgid "Write User"
-msgstr "Usuari modificació"
+msgstr "Usuari de modificació"
 
 msgctxt "field:farm.farrowing.event-farm.animal.group,animal_group:"
 msgid "Group"
@@ -1017,15 +1017,15 @@ msgstr "Grup"
 
 msgctxt "field:farm.farrowing.event-farm.animal.group,create_date:"
 msgid "Create Date"
-msgstr "Data creació"
+msgstr "Data de creació"
 
 msgctxt "field:farm.farrowing.event-farm.animal.group,create_uid:"
 msgid "Create User"
-msgstr "Usuari creació"
+msgstr "Usuari de creació"
 
 msgctxt "field:farm.farrowing.event-farm.animal.group,event:"
 msgid "Farrowing Event"
-msgstr "Event de part"
+msgstr "Esdeveniment de part"
 
 msgctxt "field:farm.farrowing.event-farm.animal.group,id:"
 msgid "ID"
@@ -1037,19 +1037,19 @@ msgstr "Nom"
 
 msgctxt "field:farm.farrowing.event-farm.animal.group,write_date:"
 msgid "Write Date"
-msgstr "Data modificació"
+msgstr "Data de modificació"
 
 msgctxt "field:farm.farrowing.event-farm.animal.group,write_uid:"
 msgid "Write User"
-msgstr "Usuari modificació"
+msgstr "Usuari de modificació"
 
 msgctxt "field:farm.farrowing.problem,create_date:"
 msgid "Create Date"
-msgstr "Data creació"
+msgstr "Data de creació"
 
 msgctxt "field:farm.farrowing.problem,create_uid:"
 msgid "Create User"
-msgstr "Usuari creació"
+msgstr "Usuari de creació"
 
 msgctxt "field:farm.farrowing.problem,id:"
 msgid "ID"
@@ -1065,11 +1065,11 @@ msgstr "Nom"
 
 msgctxt "field:farm.farrowing.problem,write_date:"
 msgid "Write Date"
-msgstr "Data modificació"
+msgstr "Data de modificació"
 
 msgctxt "field:farm.farrowing.problem,write_uid:"
 msgid "Write User"
-msgstr "Usuari modificació"
+msgstr "Usuari de modificació"
 
 msgctxt "field:farm.feed.animal_location_date,animal:"
 msgid "Animal"
@@ -1081,27 +1081,27 @@ msgstr "Grup"
 
 msgctxt "field:farm.feed.animal_location_date,animal_type:"
 msgid "Animal Type"
-msgstr "Tipus animal"
+msgstr "Tipus d'animal"
 
 msgctxt "field:farm.feed.animal_location_date,animals_qty:"
 msgid "Num. Animals"
-msgstr ""
+msgstr "Nombre d'animals"
 
 msgctxt "field:farm.feed.animal_location_date,consumed_qty:"
 msgid "Consumed Qty."
-msgstr ""
+msgstr "Quantitat consumida"
 
 msgctxt "field:farm.feed.animal_location_date,consumed_qty_animal:"
 msgid "Consumed Qty. per Animal"
-msgstr ""
+msgstr "Quantitat consumida per animal"
 
 msgctxt "field:farm.feed.animal_location_date,create_date:"
 msgid "Create Date"
-msgstr "Data creació"
+msgstr "Data de creació"
 
 msgctxt "field:farm.feed.animal_location_date,create_uid:"
 msgid "Create User"
-msgstr "Usuari creació"
+msgstr "Usuari de creació"
 
 msgctxt "field:farm.feed.animal_location_date,date:"
 msgid "Date"
@@ -1117,7 +1117,7 @@ msgstr "Inventaris"
 
 msgctxt "field:farm.feed.animal_location_date,location:"
 msgid "Location fed"
-msgstr ""
+msgstr "Ubicació abastida de pinso"
 
 msgctxt "field:farm.feed.animal_location_date,rec_name:"
 msgid "Name"
@@ -1125,11 +1125,11 @@ msgstr "Nom"
 
 msgctxt "field:farm.feed.animal_location_date,write_date:"
 msgid "Write Date"
-msgstr "Data modificació"
+msgstr "Data de modificació"
 
 msgctxt "field:farm.feed.animal_location_date,write_uid:"
 msgid "Write User"
-msgstr "Usuari modificació"
+msgstr "Usuari de modificació"
 
 msgctxt "field:farm.feed.event,animal:"
 msgid "Animal"
@@ -1141,15 +1141,15 @@ msgstr "Grup"
 
 msgctxt "field:farm.feed.event,animal_type:"
 msgid "Animal Type"
-msgstr "Tipus animal"
+msgstr "Tipus d'animal"
 
 msgctxt "field:farm.feed.event,create_date:"
 msgid "Create Date"
-msgstr "Data creació"
+msgstr "Data de creació"
 
 msgctxt "field:farm.feed.event,create_uid:"
 msgid "Create User"
-msgstr "Usuari creació"
+msgstr "Usuari de creació"
 
 msgctxt "field:farm.feed.event,employee:"
 msgid "Employee"
@@ -1165,19 +1165,19 @@ msgstr "Granja"
 
 msgctxt "field:farm.feed.event,feed_inventory:"
 msgid "Inventory"
-msgstr "Inventory"
+msgstr "Inventari"
 
 msgctxt "field:farm.feed.event,feed_location:"
 msgid "Feed Source"
-msgstr ""
+msgstr "Origen del pinso"
 
 msgctxt "field:farm.feed.event,feed_lot:"
 msgid "Feed Lot"
-msgstr ""
+msgstr "Lot de pinso"
 
 msgctxt "field:farm.feed.event,feed_product:"
 msgid "Feed"
-msgstr "Pienso"
+msgstr "Pinso"
 
 msgctxt "field:farm.feed.event,feed_quantity:"
 msgid "Consumed Quantity"
@@ -1185,7 +1185,7 @@ msgstr "Quantitat consumida"
 
 msgctxt "field:farm.feed.event,feed_quantity_animal_day:"
 msgid "Qty. per Animal-Day"
-msgstr "Qty. per Animal-Day"
+msgstr "Quantitat per animal i dia"
 
 msgctxt "field:farm.feed.event,id:"
 msgid "ID"
@@ -1201,7 +1201,7 @@ msgstr "Lot"
 
 msgctxt "field:farm.feed.event,move:"
 msgid "Stock Move"
-msgstr "Moviment d'existències"
+msgstr "Moviment d'estoc"
 
 msgctxt "field:farm.feed.event,notes:"
 msgid "Notes"
@@ -1213,7 +1213,7 @@ msgstr "Ordre"
 
 msgctxt "field:farm.feed.event,quantity:"
 msgid "Num. of animals"
-msgstr "Num. of animals"
+msgstr "Nombre d'animals"
 
 msgctxt "field:farm.feed.event,rec_name:"
 msgid "Name"
@@ -1233,11 +1233,11 @@ msgstr "Estat"
 
 msgctxt "field:farm.feed.event,timestamp:"
 msgid "Date & Time"
-msgstr ""
+msgstr "Data i hora"
 
 msgctxt "field:farm.feed.event,unit_digits:"
 msgid "Unit Digits"
-msgstr "Dígits de la unitat"
+msgstr "Decimals de la unitat"
 
 msgctxt "field:farm.feed.event,uom:"
 msgid "UOM"
@@ -1245,27 +1245,27 @@ msgstr "UdM"
 
 msgctxt "field:farm.feed.event,write_date:"
 msgid "Write Date"
-msgstr "Data modificació"
+msgstr "Data de modificació"
 
 msgctxt "field:farm.feed.event,write_uid:"
 msgid "Write User"
-msgstr "Usuari modificació"
+msgstr "Usuari de modificació"
 
 msgctxt "field:farm.feed.inventory,create_date:"
 msgid "Create Date"
-msgstr "Data creació"
+msgstr "Data de creació"
 
 msgctxt "field:farm.feed.inventory,create_uid:"
 msgid "Create User"
-msgstr "Usuari creació"
+msgstr "Usuari de creació"
 
 msgctxt "field:farm.feed.inventory,dest_locations:"
 msgid "Locations to fed"
-msgstr ""
+msgstr "Ubicacions on se subministra pinso"
 
 msgctxt "field:farm.feed.inventory,feed_events:"
 msgid "Feed Events"
-msgstr "Events de pinso"
+msgstr "Esdeveniments de consum de pinso"
 
 msgctxt "field:farm.feed.inventory,id:"
 msgid "ID"
@@ -1273,7 +1273,7 @@ msgstr "Identificador"
 
 msgctxt "field:farm.feed.inventory,location:"
 msgid "Silo"
-msgstr "Silo"
+msgstr "Sitja"
 
 msgctxt "field:farm.feed.inventory,prev_inventory:"
 msgid "Previous Inventory"
@@ -1297,11 +1297,11 @@ msgstr "Estat"
 
 msgctxt "field:farm.feed.inventory,timestamp:"
 msgid "Date & Time"
-msgstr ""
+msgstr "Data i hora"
 
 msgctxt "field:farm.feed.inventory,unit_digits:"
 msgid "Unit Digits"
-msgstr "Dígits de la unitat"
+msgstr "Decimals de la unitat"
 
 msgctxt "field:farm.feed.inventory,uom:"
 msgid "UOM"
@@ -1309,19 +1309,19 @@ msgstr "UdM"
 
 msgctxt "field:farm.feed.inventory,write_date:"
 msgid "Write Date"
-msgstr "Data modificació"
+msgstr "Data de modificació"
 
 msgctxt "field:farm.feed.inventory,write_uid:"
 msgid "Write User"
-msgstr "Usuari modificació"
+msgstr "Usuari de modificació"
 
 msgctxt "field:farm.feed.inventory-stock.location,create_date:"
 msgid "Create Date"
-msgstr "Data creació"
+msgstr "Data de creació"
 
 msgctxt "field:farm.feed.inventory-stock.location,create_uid:"
 msgid "Create User"
-msgstr "Usuari creació"
+msgstr "Usuari de creació"
 
 msgctxt "field:farm.feed.inventory-stock.location,id:"
 msgid "ID"
@@ -1329,7 +1329,7 @@ msgstr "Identificador"
 
 msgctxt "field:farm.feed.inventory-stock.location,inventory:"
 msgid "Inventory"
-msgstr "Inventory"
+msgstr "Inventari"
 
 msgctxt "field:farm.feed.inventory-stock.location,location:"
 msgid "Location"
@@ -1341,31 +1341,31 @@ msgstr "Nom"
 
 msgctxt "field:farm.feed.inventory-stock.location,write_date:"
 msgid "Write Date"
-msgstr "Data modificació"
+msgstr "Data de modificació"
 
 msgctxt "field:farm.feed.inventory-stock.location,write_uid:"
 msgid "Write User"
-msgstr "Usuari modificació"
+msgstr "Usuari de modificació"
 
 msgctxt "field:farm.feed.provisional_inventory,create_date:"
 msgid "Create Date"
-msgstr "Data creació"
+msgstr "Data de creació"
 
 msgctxt "field:farm.feed.provisional_inventory,create_uid:"
 msgid "Create User"
-msgstr "Usuari creació"
+msgstr "Usuari de creació"
 
 msgctxt "field:farm.feed.provisional_inventory,dest_locations:"
 msgid "Locations to fed"
-msgstr ""
+msgstr "Ubicacions on se subministra pinso"
 
 msgctxt "field:farm.feed.provisional_inventory,feed_events:"
 msgid "Feed Events"
-msgstr "Events de pinso"
+msgstr "Esdeveniments de consum de pinso"
 
 msgctxt "field:farm.feed.provisional_inventory,feed_inventory:"
 msgid "Inventory"
-msgstr "Inventory"
+msgstr "Inventari"
 
 msgctxt "field:farm.feed.provisional_inventory,id:"
 msgid "ID"
@@ -1373,15 +1373,15 @@ msgstr "ID"
 
 msgctxt "field:farm.feed.provisional_inventory,inventory:"
 msgid "Standard Inventory"
-msgstr "Standard Inventory"
+msgstr "Inventari estàndard"
 
 msgctxt "field:farm.feed.provisional_inventory,location:"
 msgid "Silo"
-msgstr "Silo"
+msgstr "Sitja"
 
 msgctxt "field:farm.feed.provisional_inventory,prev_inventory_date:"
 msgid "Previous Inventory Date"
-msgstr "Data inventari anterior"
+msgstr "Data de l'inventari anterior"
 
 msgctxt "field:farm.feed.provisional_inventory,quantity:"
 msgid "Quantity"
@@ -1401,11 +1401,11 @@ msgstr "Estat"
 
 msgctxt "field:farm.feed.provisional_inventory,timestamp:"
 msgid "Date & Time"
-msgstr ""
+msgstr "Data i hora"
 
 msgctxt "field:farm.feed.provisional_inventory,unit_digits:"
 msgid "Unit Digits"
-msgstr "Dígits de la unitat"
+msgstr "Decimals de la unitat"
 
 msgctxt "field:farm.feed.provisional_inventory,uom:"
 msgid "UOM"
@@ -1413,11 +1413,11 @@ msgstr "UdM"
 
 msgctxt "field:farm.feed.provisional_inventory,write_date:"
 msgid "Write Date"
-msgstr "Data modificació"
+msgstr "Data de modificació"
 
 msgctxt "field:farm.feed.provisional_inventory,write_uid:"
 msgid "Write User"
-msgstr "Usuari modificació"
+msgstr "Usuari de modificació"
 
 msgctxt "field:farm.foster.event,animal:"
 msgid "Animal"
@@ -1429,15 +1429,15 @@ msgstr "Grup"
 
 msgctxt "field:farm.foster.event,animal_type:"
 msgid "Animal Type"
-msgstr "Tipus animal"
+msgstr "Tipus d'animal"
 
 msgctxt "field:farm.foster.event,create_date:"
 msgid "Create Date"
-msgstr "Data creació"
+msgstr "Data de creació"
 
 msgctxt "field:farm.foster.event,create_uid:"
 msgid "Create User"
-msgstr "Usuari creació"
+msgstr "Usuari de creació"
 
 msgctxt "field:farm.foster.event,employee:"
 msgid "Employee"
@@ -1449,11 +1449,11 @@ msgstr "Granja"
 
 msgctxt "field:farm.foster.event,farrowing_group:"
 msgid "Farrowing Group"
-msgstr ""
+msgstr "Grup de cries del part"
 
 msgctxt "field:farm.foster.event,female_cycle:"
 msgid "Female Cycle"
-msgstr "Cicle de femella"
+msgstr "Cicle de la femella"
 
 msgctxt "field:farm.foster.event,id:"
 msgid "ID"
@@ -1469,7 +1469,7 @@ msgstr "Lot"
 
 msgctxt "field:farm.foster.event,move:"
 msgid "Stock Move"
-msgstr "Moviment d'existències"
+msgstr "Moviment d'estoc"
 
 msgctxt "field:farm.foster.event,notes:"
 msgid "Notes"
@@ -1481,11 +1481,11 @@ msgstr "Ordre"
 
 msgctxt "field:farm.foster.event,pair_event:"
 msgid "Pair Foster Event"
-msgstr ""
+msgstr "Esdeveniment d'adopció associat"
 
 msgctxt "field:farm.foster.event,pair_female:"
 msgid "Pair Female"
-msgstr ""
+msgstr "Altra femella"
 
 msgctxt "field:farm.foster.event,quantity:"
 msgid "Fosters"
@@ -1505,15 +1505,15 @@ msgstr "Estat"
 
 msgctxt "field:farm.foster.event,timestamp:"
 msgid "Date & Time"
-msgstr ""
+msgstr "Data i hora"
 
 msgctxt "field:farm.foster.event,write_date:"
 msgid "Write Date"
-msgstr "Data modificació"
+msgstr "Data de modificació"
 
 msgctxt "field:farm.foster.event,write_uid:"
 msgid "Write User"
-msgstr "Usuari modificació"
+msgstr "Usuari de modificació"
 
 msgctxt "field:farm.insemination.event,animal:"
 msgid "Animal"
@@ -1525,27 +1525,27 @@ msgstr "Grup"
 
 msgctxt "field:farm.insemination.event,animal_type:"
 msgid "Animal Type"
-msgstr "Tipus animal"
+msgstr "Tipus d'animal"
 
 msgctxt "field:farm.insemination.event,create_date:"
 msgid "Create Date"
-msgstr "Data creació"
+msgstr "Data de creació"
 
 msgctxt "field:farm.insemination.event,create_uid:"
 msgid "Create User"
-msgstr "Usuari creació"
+msgstr "Usuari de creació"
 
 msgctxt "field:farm.insemination.event,dose_bom:"
 msgid "Dose"
-msgstr "Dosis"
+msgstr "Dosi"
 
 msgctxt "field:farm.insemination.event,dose_lot:"
 msgid "Dose Lot"
-msgstr "Lot dosis"
+msgstr "Lot de dosis"
 
 msgctxt "field:farm.insemination.event,dose_product:"
 msgid "Dose Product"
-msgstr "Producte Dosis"
+msgstr "Producte de la dosi"
 
 msgctxt "field:farm.insemination.event,employee:"
 msgid "Employee"
@@ -1557,7 +1557,7 @@ msgstr "Granja"
 
 msgctxt "field:farm.insemination.event,female_cycle:"
 msgid "Female Cycle"
-msgstr "Cicle de femella"
+msgstr "Cicle de la femella"
 
 msgctxt "field:farm.insemination.event,id:"
 msgid "ID"
@@ -1573,7 +1573,7 @@ msgstr "Lot"
 
 msgctxt "field:farm.insemination.event,move:"
 msgid "Stock Move"
-msgstr "Moviment d'existències"
+msgstr "Moviment d'estoc"
 
 msgctxt "field:farm.insemination.event,notes:"
 msgid "Notes"
@@ -1597,15 +1597,15 @@ msgstr "Estat"
 
 msgctxt "field:farm.insemination.event,timestamp:"
 msgid "Date & Time"
-msgstr ""
+msgstr "Data i hora"
 
 msgctxt "field:farm.insemination.event,write_date:"
 msgid "Write Date"
-msgstr "Data modificació"
+msgstr "Data de modificació"
 
 msgctxt "field:farm.insemination.event,write_uid:"
 msgid "Write User"
-msgstr "Usuari modificació"
+msgstr "Usuari de modificació"
 
 msgctxt "field:farm.medication.event,animal:"
 msgid "Animal"
@@ -1617,15 +1617,15 @@ msgstr "Grup"
 
 msgctxt "field:farm.medication.event,animal_type:"
 msgid "Animal Type"
-msgstr "Tipus animal"
+msgstr "Tipus d'animal"
 
 msgctxt "field:farm.medication.event,create_date:"
 msgid "Create Date"
-msgstr "Data creació"
+msgstr "Data de creació"
 
 msgctxt "field:farm.medication.event,create_uid:"
 msgid "Create User"
-msgstr "Usuari creació"
+msgstr "Usuari de creació"
 
 msgctxt "field:farm.medication.event,employee:"
 msgid "Employee"
@@ -1641,19 +1641,19 @@ msgstr "Granja"
 
 msgctxt "field:farm.medication.event,feed_location:"
 msgid "Feed/Medication Source"
-msgstr "Origen Pinso/Medicament"
+msgstr "Origen del pinso o del medicament"
 
 msgctxt "field:farm.medication.event,feed_lot:"
 msgid "Feed/Medication Lot"
-msgstr "Lot Pinso/Medicament"
+msgstr "Lot de pinso o medicament"
 
 msgctxt "field:farm.medication.event,feed_product:"
 msgid "Feed/Medication Product"
-msgstr "Pinso/Medicament"
+msgstr "Pinso o medicament"
 
 msgctxt "field:farm.medication.event,feed_product_uom_category:"
 msgid "Feed Uom Category"
-msgstr ""
+msgstr "Categoria de la unitat de mesura del pinso"
 
 msgctxt "field:farm.medication.event,feed_quantity:"
 msgid "Consumed Quantity"
@@ -1681,7 +1681,7 @@ msgstr "Data inicial"
 
 msgctxt "field:farm.medication.event,move:"
 msgid "Stock Move"
-msgstr "Moviment d'existències"
+msgstr "Moviment d'estoc"
 
 msgctxt "field:farm.medication.event,notes:"
 msgid "Notes"
@@ -1693,7 +1693,7 @@ msgstr "Ordre"
 
 msgctxt "field:farm.medication.event,quantity:"
 msgid "Num. of animals"
-msgstr "Quantitat"
+msgstr "Nombre d'animals"
 
 msgctxt "field:farm.medication.event,rec_name:"
 msgid "Name"
@@ -1713,11 +1713,11 @@ msgstr "Estat"
 
 msgctxt "field:farm.medication.event,timestamp:"
 msgid "Date & Time"
-msgstr ""
+msgstr "Data i hora"
 
 msgctxt "field:farm.medication.event,unit_digits:"
 msgid "Unit Digits"
-msgstr "Dígits de la unitat"
+msgstr "Decimals de la unitat"
 
 msgctxt "field:farm.medication.event,uom:"
 msgid "UOM"
@@ -1725,11 +1725,11 @@ msgstr "UdM"
 
 msgctxt "field:farm.medication.event,write_date:"
 msgid "Write Date"
-msgstr "Data modificació"
+msgstr "Data de modificació"
 
 msgctxt "field:farm.medication.event,write_uid:"
 msgid "Write User"
-msgstr "Usuari modificació"
+msgstr "Usuari de modificació"
 
 msgctxt "field:farm.move.event,animal:"
 msgid "Animal"
@@ -1741,15 +1741,15 @@ msgstr "Grup"
 
 msgctxt "field:farm.move.event,animal_type:"
 msgid "Animal Type"
-msgstr "Tipus animal"
+msgstr "Tipus d'animal"
 
 msgctxt "field:farm.move.event,create_date:"
 msgid "Create Date"
-msgstr "Data creació"
+msgstr "Data de creació"
 
 msgctxt "field:farm.move.event,create_uid:"
 msgid "Create User"
-msgstr "Usuari creació"
+msgstr "Usuari de creació"
 
 msgctxt "field:farm.move.event,employee:"
 msgid "Employee"
@@ -1773,7 +1773,7 @@ msgstr "Lot"
 
 msgctxt "field:farm.move.event,move:"
 msgid "Stock Move"
-msgstr "Moviment d'existències"
+msgstr "Moviment d'estoc"
 
 msgctxt "field:farm.move.event,notes:"
 msgid "Notes"
@@ -1801,19 +1801,19 @@ msgstr "Estat"
 
 msgctxt "field:farm.move.event,timestamp:"
 msgid "Date & Time"
-msgstr ""
+msgstr "Data i hora"
 
 msgctxt "field:farm.move.event,to_location:"
 msgid "Destination"
-msgstr "Destí"
+msgstr "Destinació"
 
 msgctxt "field:farm.move.event,unit_digits:"
 msgid "Unit Digits"
-msgstr "Dígits de la unitat"
+msgstr "Decimals de la unitat"
 
 msgctxt "field:farm.move.event,unit_price:"
 msgid "Unit Price"
-msgstr "Preu unitat"
+msgstr "Preu unitari"
 
 msgctxt "field:farm.move.event,uom:"
 msgid "UOM"
@@ -1825,15 +1825,15 @@ msgstr "Pes"
 
 msgctxt "field:farm.move.event,weight_record:"
 msgid "Weight Record"
-msgstr ""
+msgstr "Registre de pes"
 
 msgctxt "field:farm.move.event,write_date:"
 msgid "Write Date"
-msgstr "Data modificació"
+msgstr "Data de modificació"
 
 msgctxt "field:farm.move.event,write_uid:"
 msgid "Write User"
-msgstr "Usuari modificació"
+msgstr "Usuari de modificació"
 
 msgctxt "field:farm.pregnancy_diagnosis.event,animal:"
 msgid "Animal"
@@ -1845,15 +1845,15 @@ msgstr "Grup"
 
 msgctxt "field:farm.pregnancy_diagnosis.event,animal_type:"
 msgid "Animal Type"
-msgstr "Tipus animal"
+msgstr "Tipus d'animal"
 
 msgctxt "field:farm.pregnancy_diagnosis.event,create_date:"
 msgid "Create Date"
-msgstr "Data creació"
+msgstr "Data de creació"
 
 msgctxt "field:farm.pregnancy_diagnosis.event,create_uid:"
 msgid "Create User"
-msgstr "Usuari creació"
+msgstr "Usuari de creació"
 
 msgctxt "field:farm.pregnancy_diagnosis.event,employee:"
 msgid "Employee"
@@ -1865,7 +1865,7 @@ msgstr "Granja"
 
 msgctxt "field:farm.pregnancy_diagnosis.event,female_cycle:"
 msgid "Female Cycle"
-msgstr "Cicle de femella"
+msgstr "Cicle de la femella"
 
 msgctxt "field:farm.pregnancy_diagnosis.event,id:"
 msgid "ID"
@@ -1901,15 +1901,15 @@ msgstr "Estat"
 
 msgctxt "field:farm.pregnancy_diagnosis.event,timestamp:"
 msgid "Date & Time"
-msgstr ""
+msgstr "Data i hora"
 
 msgctxt "field:farm.pregnancy_diagnosis.event,write_date:"
 msgid "Write Date"
-msgstr "Data modificació"
+msgstr "Data de modificació"
 
 msgctxt "field:farm.pregnancy_diagnosis.event,write_uid:"
 msgid "Write User"
-msgstr "Usuari modificació"
+msgstr "Usuari de modificació"
 
 msgctxt "field:farm.removal.event,animal:"
 msgid "Animal"
@@ -1921,15 +1921,15 @@ msgstr "Grup"
 
 msgctxt "field:farm.removal.event,animal_type:"
 msgid "Animal Type"
-msgstr "Tipus animal"
+msgstr "Tipus d'animal"
 
 msgctxt "field:farm.removal.event,create_date:"
 msgid "Create Date"
-msgstr "Data creació"
+msgstr "Data de creació"
 
 msgctxt "field:farm.removal.event,create_uid:"
 msgid "Create User"
-msgstr "Usuari creació"
+msgstr "Usuari de creació"
 
 msgctxt "field:farm.removal.event,employee:"
 msgid "Employee"
@@ -1953,7 +1953,7 @@ msgstr "Lot"
 
 msgctxt "field:farm.removal.event,move:"
 msgid "Stock Move"
-msgstr "Moviment d'existències"
+msgstr "Moviment d'estoc"
 
 msgctxt "field:farm.removal.event,notes:"
 msgid "Notes"
@@ -1969,7 +1969,7 @@ msgstr "Quantitat"
 
 msgctxt "field:farm.removal.event,reason:"
 msgid "Reason"
-msgstr "Raó"
+msgstr "Motiu"
 
 msgctxt "field:farm.removal.event,rec_name:"
 msgid "Name"
@@ -1989,23 +1989,23 @@ msgstr "Estat"
 
 msgctxt "field:farm.removal.event,timestamp:"
 msgid "Date & Time"
-msgstr ""
+msgstr "Data i hora"
 
 msgctxt "field:farm.removal.event,write_date:"
 msgid "Write Date"
-msgstr "Data modificació"
+msgstr "Data de modificació"
 
 msgctxt "field:farm.removal.event,write_uid:"
 msgid "Write User"
-msgstr "Usuari modificació"
+msgstr "Usuari de modificació"
 
 msgctxt "field:farm.removal.reason,create_date:"
 msgid "Create Date"
-msgstr "Data creació"
+msgstr "Data de creació"
 
 msgctxt "field:farm.removal.reason,create_uid:"
 msgid "Create User"
-msgstr "Usuari creació"
+msgstr "Usuari de creació"
 
 msgctxt "field:farm.removal.reason,id:"
 msgid "ID"
@@ -2021,19 +2021,19 @@ msgstr "Nom"
 
 msgctxt "field:farm.removal.reason,write_date:"
 msgid "Write Date"
-msgstr "Data modificació"
+msgstr "Data de modificació"
 
 msgctxt "field:farm.removal.reason,write_uid:"
 msgid "Write User"
-msgstr "Usuari modificació"
+msgstr "Usuari de modificació"
 
 msgctxt "field:farm.removal.type,create_date:"
 msgid "Create Date"
-msgstr "Data creació"
+msgstr "Data de creació"
 
 msgctxt "field:farm.removal.type,create_uid:"
 msgid "Create User"
-msgstr "Usuari creació"
+msgstr "Usuari de creació"
 
 msgctxt "field:farm.removal.type,id:"
 msgid "ID"
@@ -2049,31 +2049,31 @@ msgstr "Nom"
 
 msgctxt "field:farm.removal.type,write_date:"
 msgid "Write Date"
-msgstr "Data modificació"
+msgstr "Data de modificació"
 
 msgctxt "field:farm.removal.type,write_uid:"
 msgid "Write User"
-msgstr "Usuari modificació"
+msgstr "Usuari de modificació"
 
 msgctxt "field:farm.semen_extraction.dose,bom:"
 msgid "Container"
-msgstr ""
+msgstr "Envàs"
 
 msgctxt "field:farm.semen_extraction.dose,create_date:"
 msgid "Create Date"
-msgstr "Data creació"
+msgstr "Data de creació"
 
 msgctxt "field:farm.semen_extraction.dose,create_uid:"
 msgid "Create User"
-msgstr "Usuari creació"
+msgstr "Usuari de creació"
 
 msgctxt "field:farm.semen_extraction.dose,dose_product:"
 msgid "dose_product"
-msgstr ""
+msgstr "Producte de la dosi"
 
 msgctxt "field:farm.semen_extraction.dose,event:"
 msgid "Event"
-msgstr ""
+msgstr "Esdeveniment"
 
 msgctxt "field:farm.semen_extraction.dose,id:"
 msgid "ID"
@@ -2085,11 +2085,11 @@ msgstr "Lot"
 
 msgctxt "field:farm.semen_extraction.dose,production:"
 msgid "Dose Production"
-msgstr "Producció dosis"
+msgstr "Producció de dosis"
 
 msgctxt "field:farm.semen_extraction.dose,quantity:"
 msgid "Quantity (Units)"
-msgstr ""
+msgstr "Quantitat (unitats)"
 
 msgctxt "field:farm.semen_extraction.dose,rec_name:"
 msgid "Name"
@@ -2097,15 +2097,15 @@ msgstr "Nom"
 
 msgctxt "field:farm.semen_extraction.dose,semen_qty:"
 msgid "Semen Qty."
-msgstr ""
+msgstr "Quantitat de semen"
 
 msgctxt "field:farm.semen_extraction.dose,semen_unit_digits:"
 msgid "Semen Unit Digits"
-msgstr ""
+msgstr "Decimals de la unitat de semen"
 
 msgctxt "field:farm.semen_extraction.dose,sequence:"
 msgid "Line Num."
-msgstr ""
+msgstr "Número de línia"
 
 msgctxt "field:farm.semen_extraction.dose,specie:"
 msgid "Specie"
@@ -2113,15 +2113,15 @@ msgstr "Espècie"
 
 msgctxt "field:farm.semen_extraction.dose,state:"
 msgid "Event State"
-msgstr ""
+msgstr "Estat de l'esdeveniment"
 
 msgctxt "field:farm.semen_extraction.dose,write_date:"
 msgid "Write Date"
-msgstr "Data modificació"
+msgstr "Data de modificació"
 
 msgctxt "field:farm.semen_extraction.dose,write_uid:"
 msgid "Write User"
-msgstr "Usuari modificació"
+msgstr "Usuari de modificació"
 
 msgctxt "field:farm.semen_extraction.event,animal:"
 msgid "Animal"
@@ -2133,19 +2133,19 @@ msgstr "Grup"
 
 msgctxt "field:farm.semen_extraction.event,animal_type:"
 msgid "Animal Type"
-msgstr "Tipus animal"
+msgstr "Tipus d'animal"
 
 msgctxt "field:farm.semen_extraction.event,create_date:"
 msgid "Create Date"
-msgstr "Data creació"
+msgstr "Data de creació"
 
 msgctxt "field:farm.semen_extraction.event,create_uid:"
 msgid "Create User"
-msgstr "Usuari creació"
+msgstr "Usuari de creació"
 
 msgctxt "field:farm.semen_extraction.event,dose_bom:"
 msgid "Dose Container"
-msgstr ""
+msgstr "Envàs de la dosi"
 
 msgctxt "field:farm.semen_extraction.event,dose_calculated_units:"
 msgid "Calculated Doses"
@@ -2153,7 +2153,7 @@ msgstr "Dosis calculades"
 
 msgctxt "field:farm.semen_extraction.event,dose_location:"
 msgid "Doses Location"
-msgstr ""
+msgstr "Ubicació de les dosis"
 
 msgctxt "field:farm.semen_extraction.event,doses:"
 msgid "Doses"
@@ -2161,7 +2161,7 @@ msgstr "Dosis"
 
 msgctxt "field:farm.semen_extraction.event,doses_semen_qty:"
 msgid "Dose Semen Qty."
-msgstr ""
+msgstr "Quantitat de semen per dosi"
 
 msgctxt "field:farm.semen_extraction.event,employee:"
 msgid "Employee"
@@ -2177,11 +2177,11 @@ msgstr "Resultat de la fórmula"
 
 msgctxt "field:farm.semen_extraction.event,formula_unit_digits:"
 msgid "Formula Unit Digits"
-msgstr ""
+msgstr "Decimals de la unitat de la fórmula"
 
 msgctxt "field:farm.semen_extraction.event,formula_uom:"
 msgid "Formula UOM"
-msgstr ""
+msgstr "Unitat de mesura de la fórmula"
 
 msgctxt "field:farm.semen_extraction.event,id:"
 msgid "ID"
@@ -2205,31 +2205,31 @@ msgstr "Nom"
 
 msgctxt "field:farm.semen_extraction.event,semen_calculated_qty:"
 msgid "Calc. Semen Produced Qty."
-msgstr ""
+msgstr "Quantitat calculada de semen produït"
 
 msgctxt "field:farm.semen_extraction.event,semen_lot:"
 msgid "Semen Lot"
-msgstr ""
+msgstr "Lot de semen"
 
 msgctxt "field:farm.semen_extraction.event,semen_move:"
 msgid "Semen Move"
-msgstr ""
+msgstr "Moviment de semen"
 
 msgctxt "field:farm.semen_extraction.event,semen_product:"
 msgid "Semen's Product"
-msgstr ""
+msgstr "Producte de semen"
 
 msgctxt "field:farm.semen_extraction.event,semen_qty:"
 msgid "Semen Produced Qty."
-msgstr ""
+msgstr "Quantitat de semen produïda"
 
 msgctxt "field:farm.semen_extraction.event,semen_remaining_qty:"
 msgid "Remaining Semen"
-msgstr ""
+msgstr "Semen restant"
 
 msgctxt "field:farm.semen_extraction.event,solvent_calculated_qty:"
 msgid "Calc. Semen Solvent Qty."
-msgstr ""
+msgstr "Quantitat calculada de diluent"
 
 msgctxt "field:farm.semen_extraction.event,specie:"
 msgid "Specie"
@@ -2241,43 +2241,43 @@ msgstr "Estat"
 
 msgctxt "field:farm.semen_extraction.event,test:"
 msgid "Quality Test"
-msgstr "Test de qualitat"
+msgstr "Prova de qualitat"
 
 msgctxt "field:farm.semen_extraction.event,timestamp:"
 msgid "Date & Time"
-msgstr ""
+msgstr "Data i hora"
 
 msgctxt "field:farm.semen_extraction.event,untreated_semen_qty:"
 msgid "Semen Extracted Qty."
-msgstr ""
+msgstr "Quantitat de semen extret"
 
 msgctxt "field:farm.semen_extraction.event,untreated_semen_unit_digits:"
 msgid "Semen Extracted Unit Digits"
-msgstr ""
+msgstr "Decimals de la unitat de semen extret"
 
 msgctxt "field:farm.semen_extraction.event,untreated_semen_uom:"
 msgid "Semen Extracted UOM"
-msgstr ""
+msgstr "Unitat de mesura del semen extret"
 
 msgctxt "field:farm.semen_extraction.event,write_date:"
 msgid "Write Date"
-msgstr "Data modificació"
+msgstr "Data de modificació"
 
 msgctxt "field:farm.semen_extraction.event,write_uid:"
 msgid "Write User"
-msgstr "Usuari modificació"
+msgstr "Usuari de modificació"
 
 msgctxt "field:farm.semen_extraction.event-quality.test,create_date:"
 msgid "Create Date"
-msgstr "Data creació"
+msgstr "Data de creació"
 
 msgctxt "field:farm.semen_extraction.event-quality.test,create_uid:"
 msgid "Create User"
-msgstr "Usuari creació"
+msgstr "Usuari de creació"
 
 msgctxt "field:farm.semen_extraction.event-quality.test,event:"
 msgid "Semen Extraction Event"
-msgstr ""
+msgstr "Esdeveniment d'extracció de semen"
 
 msgctxt "field:farm.semen_extraction.event-quality.test,id:"
 msgid "ID"
@@ -2289,15 +2289,15 @@ msgstr "Nom"
 
 msgctxt "field:farm.semen_extraction.event-quality.test,test:"
 msgid "Quality Test"
-msgstr "Test de qualitat"
+msgstr "Prova de qualitat"
 
 msgctxt "field:farm.semen_extraction.event-quality.test,write_date:"
 msgid "Write Date"
-msgstr "Data modificació"
+msgstr "Data de modificació"
 
 msgctxt "field:farm.semen_extraction.event-quality.test,write_uid:"
 msgid "Write User"
-msgstr "Usuari modificació"
+msgstr "Usuari de modificació"
 
 msgctxt "field:farm.specie,actions:"
 msgid "Actions"
@@ -2305,47 +2305,47 @@ msgstr "Accions"
 
 msgctxt "field:farm.specie,breeds:"
 msgid "Breeds"
-msgstr ""
+msgstr "Races"
 
 msgctxt "field:farm.specie,create_date:"
 msgid "Create Date"
-msgstr "Data creació"
+msgstr "Data de creació"
 
 msgctxt "field:farm.specie,create_uid:"
 msgid "Create User"
-msgstr "Usuari creació"
+msgstr "Usuari de creació"
 
 msgctxt "field:farm.specie,events:"
 msgid "Events"
-msgstr ""
+msgstr "Esdeveniments"
 
 msgctxt "field:farm.specie,farm_lines:"
 msgid "Farms"
-msgstr "Granjes"
+msgstr "Granges"
 
 msgctxt "field:farm.specie,feed_lost_found_location:"
 msgid "Feed Lost Location"
-msgstr ""
+msgstr "Ubicació de pèrdues de pinso"
 
 msgctxt "field:farm.specie,female_enabled:"
 msgid "Females Enabled"
-msgstr ""
+msgstr "Femelles activades"
 
 msgctxt "field:farm.specie,female_product:"
 msgid "Female's Product"
-msgstr ""
+msgstr "Producte de les femelles"
 
 msgctxt "field:farm.specie,foster_location:"
 msgid "Foster Location"
-msgstr ""
+msgstr "Ubicació d'adopcions"
 
 msgctxt "field:farm.specie,group_enabled:"
 msgid "Groups Enabled"
-msgstr ""
+msgstr "Grups activats"
 
 msgctxt "field:farm.specie,group_product:"
 msgid "Group's Product"
-msgstr ""
+msgstr "Producte dels grups"
 
 msgctxt "field:farm.specie,id:"
 msgid "ID"
@@ -2353,27 +2353,27 @@ msgstr "Identificador"
 
 msgctxt "field:farm.specie,individual_enabled:"
 msgid "Individuals Enabled"
-msgstr ""
+msgstr "Individus activats"
 
 msgctxt "field:farm.specie,individual_product:"
 msgid "Individual's Product"
-msgstr ""
+msgstr "Producte dels individus"
 
 msgctxt "field:farm.specie,lost_found_location:"
 msgid "Lost and Found Location"
-msgstr ""
+msgstr "Ubicació d'animals perduts i trobats"
 
 msgctxt "field:farm.specie,male_enabled:"
 msgid "Males Enabled"
-msgstr ""
+msgstr "Mascles activats"
 
 msgctxt "field:farm.specie,male_product:"
 msgid "Male's Product"
-msgstr ""
+msgstr "Producte dels mascles"
 
 msgctxt "field:farm.specie,menus:"
 msgid "Menus"
-msgstr "Menus"
+msgstr "Menús"
 
 msgctxt "field:farm.specie,name:"
 msgid "Name"
@@ -2385,11 +2385,11 @@ msgstr "Nom"
 
 msgctxt "field:farm.specie,removed_location:"
 msgid "Removed Location"
-msgstr ""
+msgstr "Ubicació dels animals donats de baixa"
 
 msgctxt "field:farm.specie,semen_product:"
 msgid "Semen's Product"
-msgstr ""
+msgstr "Producte de semen"
 
 msgctxt "field:farm.specie,wizards:"
 msgid "Wizards"
@@ -2397,19 +2397,19 @@ msgstr "Assistents"
 
 msgctxt "field:farm.specie,write_date:"
 msgid "Write Date"
-msgstr "Data modificació"
+msgstr "Data de modificació"
 
 msgctxt "field:farm.specie,write_uid:"
 msgid "Write User"
-msgstr "Usuari modificació"
+msgstr "Usuari de modificació"
 
 msgctxt "field:farm.specie-ir.model,create_date:"
 msgid "Create Date"
-msgstr "Data creació"
+msgstr "Data de creació"
 
 msgctxt "field:farm.specie-ir.model,create_uid:"
 msgid "Create User"
-msgstr "Usuari creació"
+msgstr "Usuari de creació"
 
 msgctxt "field:farm.specie-ir.model,id:"
 msgid "ID"
@@ -2429,19 +2429,19 @@ msgstr "Espècie"
 
 msgctxt "field:farm.specie-ir.model,write_date:"
 msgid "Write Date"
-msgstr "Data modificació"
+msgstr "Data de modificació"
 
 msgctxt "field:farm.specie-ir.model,write_uid:"
 msgid "Write User"
-msgstr "Usuari modificació"
+msgstr "Usuari de modificació"
 
 msgctxt "field:farm.specie.breed,create_date:"
 msgid "Create Date"
-msgstr "Data creació"
+msgstr "Data de creació"
 
 msgctxt "field:farm.specie.breed,create_uid:"
 msgid "Create User"
-msgstr "Usuari creació"
+msgstr "Usuari de creació"
 
 msgctxt "field:farm.specie.breed,id:"
 msgid "ID"
@@ -2461,27 +2461,27 @@ msgstr "Espècie"
 
 msgctxt "field:farm.specie.breed,write_date:"
 msgid "Write Date"
-msgstr "Data modificació"
+msgstr "Data de modificació"
 
 msgctxt "field:farm.specie.breed,write_uid:"
 msgid "Write User"
-msgstr "Usuari modificació"
+msgstr "Usuari de modificació"
 
 msgctxt "field:farm.specie.farm_line,create_date:"
 msgid "Create Date"
-msgstr "Data creació"
+msgstr "Data de creació"
 
 msgctxt "field:farm.specie.farm_line,create_uid:"
 msgid "Create User"
-msgstr "Usuari creació"
+msgstr "Usuari de creació"
 
 msgctxt "field:farm.specie.farm_line,dose_lot_sequence:"
 msgid "Semen Dose Lots' Sequence"
-msgstr ""
+msgstr "Seqüència de lots de dosis de semen"
 
 msgctxt "field:farm.specie.farm_line,event_order_sequence:"
 msgid "Events Orders' Sequence"
-msgstr ""
+msgstr "Seqüència de les ordres d'esdeveniments"
 
 msgctxt "field:farm.specie.farm_line,farm:"
 msgid "Farm"
@@ -2489,11 +2489,11 @@ msgstr "Granja"
 
 msgctxt "field:farm.specie.farm_line,female_sequence:"
 msgid "Females' Sequence"
-msgstr ""
+msgstr "Seqüència de femelles"
 
 msgctxt "field:farm.specie.farm_line,group_sequence:"
 msgid "Groups' Sequence"
-msgstr ""
+msgstr "Seqüència de grups"
 
 msgctxt "field:farm.specie.farm_line,has_female:"
 msgid "Females"
@@ -2505,7 +2505,7 @@ msgstr "Grups"
 
 msgctxt "field:farm.specie.farm_line,has_individual:"
 msgid "Individuals"
-msgstr "Individuals"
+msgstr "Individus"
 
 msgctxt "field:farm.specie.farm_line,has_male:"
 msgid "Males"
@@ -2517,11 +2517,11 @@ msgstr "Identificador"
 
 msgctxt "field:farm.specie.farm_line,individual_sequence:"
 msgid "Individuals' Sequence"
-msgstr ""
+msgstr "Seqüència d'individus"
 
 msgctxt "field:farm.specie.farm_line,male_sequence:"
 msgid "Males' Sequence"
-msgstr ""
+msgstr "Seqüència de mascles"
 
 msgctxt "field:farm.specie.farm_line,rec_name:"
 msgid "Name"
@@ -2529,7 +2529,7 @@ msgstr "Nom"
 
 msgctxt "field:farm.specie.farm_line,semen_lot_sequence:"
 msgid "Extracted Semen Lots' Sequence"
-msgstr ""
+msgstr "Seqüència de lots de semen extret"
 
 msgctxt "field:farm.specie.farm_line,specie:"
 msgid "Specie"
@@ -2537,11 +2537,11 @@ msgstr "Espècie"
 
 msgctxt "field:farm.specie.farm_line,write_date:"
 msgid "Write Date"
-msgstr "Data modificació"
+msgstr "Data de modificació"
 
 msgctxt "field:farm.specie.farm_line,write_uid:"
 msgid "Write User"
-msgstr "Usuari modificació"
+msgstr "Usuari de modificació"
 
 msgctxt "field:farm.tag,animal_group:"
 msgid "Groups"
@@ -2549,15 +2549,15 @@ msgstr "Grups"
 
 msgctxt "field:farm.tag,animals:"
 msgid "Animals"
-msgstr "Animal"
+msgstr "Animals"
 
 msgctxt "field:farm.tag,create_date:"
 msgid "Create Date"
-msgstr "Data creació"
+msgstr "Data de creació"
 
 msgctxt "field:farm.tag,create_uid:"
 msgid "Create User"
-msgstr "Usuari creació"
+msgstr "Usuari de creació"
 
 msgctxt "field:farm.tag,id:"
 msgid "ID"
@@ -2573,11 +2573,11 @@ msgstr "Nom"
 
 msgctxt "field:farm.tag,write_date:"
 msgid "Write Date"
-msgstr "Data modificació"
+msgstr "Data de modificació"
 
 msgctxt "field:farm.tag,write_uid:"
 msgid "Write User"
-msgstr "Usuari modificació"
+msgstr "Usuari de modificació"
 
 msgctxt "field:farm.transformation.event,animal:"
 msgid "Animal"
@@ -2589,15 +2589,15 @@ msgstr "Grup"
 
 msgctxt "field:farm.transformation.event,animal_type:"
 msgid "Animal Type"
-msgstr "Tipus animal"
+msgstr "Tipus d'animal"
 
 msgctxt "field:farm.transformation.event,create_date:"
 msgid "Create Date"
-msgstr "Data creació"
+msgstr "Data de creació"
 
 msgctxt "field:farm.transformation.event,create_uid:"
 msgid "Create User"
-msgstr "Usuari creació"
+msgstr "Usuari de creació"
 
 msgctxt "field:farm.transformation.event,employee:"
 msgid "Employee"
@@ -2617,7 +2617,7 @@ msgstr "Identificador"
 
 msgctxt "field:farm.transformation.event,in_move:"
 msgid "Input Stock Move"
-msgstr ""
+msgstr "Moviment d'entrada"
 
 msgctxt "field:farm.transformation.event,lot:"
 msgid "Lot"
@@ -2633,7 +2633,7 @@ msgstr "Ordre"
 
 msgctxt "field:farm.transformation.event,out_move:"
 msgid "Output Stock Move"
-msgstr ""
+msgstr "Moviment de sortida"
 
 msgctxt "field:farm.transformation.event,quantity:"
 msgid "Quantity"
@@ -2653,31 +2653,31 @@ msgstr "Estat"
 
 msgctxt "field:farm.transformation.event,timestamp:"
 msgid "Date & Time"
-msgstr ""
+msgstr "Data i hora"
 
 msgctxt "field:farm.transformation.event,to_animal:"
 msgid "Destination Animal"
-msgstr ""
+msgstr "Animal de destinació"
 
 msgctxt "field:farm.transformation.event,to_animal_group:"
 msgid "Destination Group"
-msgstr ""
+msgstr "Grup de destinació"
 
 msgctxt "field:farm.transformation.event,to_animal_type:"
 msgid "Animal Type to Transform"
-msgstr ""
+msgstr "Tipus d'animal que es vol transformar"
 
 msgctxt "field:farm.transformation.event,to_location:"
 msgid "Destination"
-msgstr "Destí"
+msgstr "Destinació"
 
 msgctxt "field:farm.transformation.event,write_date:"
 msgid "Write Date"
-msgstr "Data modificació"
+msgstr "Data de modificació"
 
 msgctxt "field:farm.transformation.event,write_uid:"
 msgid "Write User"
-msgstr "Usuari modificació"
+msgstr "Usuari de modificació"
 
 msgctxt "field:farm.weaning.event,animal:"
 msgid "Animal"
@@ -2689,15 +2689,15 @@ msgstr "Grup"
 
 msgctxt "field:farm.weaning.event,animal_type:"
 msgid "Animal Type"
-msgstr "Tipus animal"
+msgstr "Tipus d'animal"
 
 msgctxt "field:farm.weaning.event,create_date:"
 msgid "Create Date"
-msgstr "Data creació"
+msgstr "Data de creació"
 
 msgctxt "field:farm.weaning.event,create_uid:"
 msgid "Create User"
-msgstr "Usuari creació"
+msgstr "Usuari de creació"
 
 msgctxt "field:farm.weaning.event,employee:"
 msgid "Employee"
@@ -2709,19 +2709,19 @@ msgstr "Granja"
 
 msgctxt "field:farm.weaning.event,farrowing_group:"
 msgid "Farrowing Group"
-msgstr ""
+msgstr "Grup de cries del part"
 
 msgctxt "field:farm.weaning.event,female_cycle:"
 msgid "Female Cycle"
-msgstr "Cicle de femella"
+msgstr "Cicle de la femella"
 
 msgctxt "field:farm.weaning.event,female_move:"
 msgid "Female Stock Move"
-msgstr ""
+msgstr "Moviment d'estoc de la femella"
 
 msgctxt "field:farm.weaning.event,female_to_location:"
 msgid "Female Destination"
-msgstr ""
+msgstr "Destinació de la femella"
 
 msgctxt "field:farm.weaning.event,id:"
 msgid "ID"
@@ -2733,7 +2733,7 @@ msgstr "Importat"
 
 msgctxt "field:farm.weaning.event,lost_move:"
 msgid "Lost Stock Move"
-msgstr ""
+msgstr "Moviment de pèrdues d'estoc"
 
 msgctxt "field:farm.weaning.event,lot:"
 msgid "Lot"
@@ -2765,47 +2765,47 @@ msgstr "Estat"
 
 msgctxt "field:farm.weaning.event,timestamp:"
 msgid "Date & Time"
-msgstr ""
+msgstr "Data i hora"
 
 msgctxt "field:farm.weaning.event,transformation_event:"
 msgid "Transformation Event"
-msgstr "Event de transformació"
+msgstr "Esdeveniment de transformació"
 
 msgctxt "field:farm.weaning.event,weaned_group:"
 msgid "Weaned Group"
-msgstr ""
+msgstr "Grup d'animals deslletats"
 
 msgctxt "field:farm.weaning.event,weaned_move:"
 msgid "Weaned Stock Move"
-msgstr ""
+msgstr "Moviment d'animals deslletats"
 
 msgctxt "field:farm.weaning.event,weaned_to_location:"
 msgid "Weaned Destination"
-msgstr ""
+msgstr "Destinació dels animals deslletats"
 
 msgctxt "field:farm.weaning.event,write_date:"
 msgid "Write Date"
-msgstr "Data modificació"
+msgstr "Data de modificació"
 
 msgctxt "field:farm.weaning.event,write_uid:"
 msgid "Write User"
-msgstr "Usuari modificació"
+msgstr "Usuari de modificació"
 
 msgctxt "field:farm.weaning.event-farm.animal.female_cycle,create_date:"
 msgid "Create Date"
-msgstr "Data creació"
+msgstr "Data de creació"
 
 msgctxt "field:farm.weaning.event-farm.animal.female_cycle,create_uid:"
 msgid "Create User"
-msgstr "Usuari creació"
+msgstr "Usuari de creació"
 
 msgctxt "field:farm.weaning.event-farm.animal.female_cycle,cycle:"
 msgid "Female Cycle"
-msgstr "Cicle de femella"
+msgstr "Cicle de la femella"
 
 msgctxt "field:farm.weaning.event-farm.animal.female_cycle,event:"
 msgid "Weaning Event"
-msgstr ""
+msgstr "Esdeveniment de deslletament"
 
 msgctxt "field:farm.weaning.event-farm.animal.female_cycle,id:"
 msgid "ID"
@@ -2817,11 +2817,11 @@ msgstr "Nom"
 
 msgctxt "field:farm.weaning.event-farm.animal.female_cycle,write_date:"
 msgid "Write Date"
-msgstr "Data modificació"
+msgstr "Data de modificació"
 
 msgctxt "field:farm.weaning.event-farm.animal.female_cycle,write_uid:"
 msgid "Write User"
-msgstr "Usuari modificació"
+msgstr "Usuari de modificació"
 
 msgctxt "field:ir.action.act_window,specie:"
 msgid "Specie"
@@ -2841,31 +2841,31 @@ msgstr "Preu del part"
 
 msgctxt "field:product.template,weaning_price:"
 msgid "Weaning Price"
-msgstr ""
+msgstr "Preu del deslletament"
 
 msgctxt "field:production.bom,semen_dose:"
 msgid "Semen Dose"
-msgstr "Dosi semen"
+msgstr "Dosi de semen"
 
 msgctxt "field:production.bom,specie:"
 msgid "Dose Specie"
-msgstr ""
+msgstr "Dosi d'una espècie"
 
 msgctxt "field:quality.test,semen_extraction:"
 msgid "Semen Extraction"
-msgstr ""
+msgstr "Extracció de semen"
 
 msgctxt "field:res.user,farms:"
 msgid "Farms"
-msgstr "Granjes"
+msgstr "Granges"
 
 msgctxt "field:res.user-stock.location,create_date:"
 msgid "Create Date"
-msgstr "Data creació"
+msgstr "Data de creació"
 
 msgctxt "field:res.user-stock.location,create_uid:"
 msgid "Create User"
-msgstr "Usuari creació"
+msgstr "Usuari de creació"
 
 msgctxt "field:res.user-stock.location,id:"
 msgid "ID"
@@ -2885,11 +2885,11 @@ msgstr "Usuari"
 
 msgctxt "field:res.user-stock.location,write_date:"
 msgid "Write Date"
-msgstr "Data modificació"
+msgstr "Data de modificació"
 
 msgctxt "field:res.user-stock.location,write_uid:"
 msgid "Write User"
-msgstr "Usuari modificació"
+msgstr "Usuari de modificació"
 
 msgctxt "field:stock.location,current_lot:"
 msgid "Current Lot"
@@ -2897,19 +2897,19 @@ msgstr "Lot actual"
 
 msgctxt "field:stock.location,locations_to_fed:"
 msgid "Locations to fed"
-msgstr ""
+msgstr "Ubicacions on se subministra pinso"
 
 msgctxt "field:stock.location,silo:"
 msgid "Silo"
-msgstr "Silo"
+msgstr "Sitja"
 
 msgctxt "field:stock.location.silo-stock.location,create_date:"
 msgid "Create Date"
-msgstr "Data creació"
+msgstr "Data de creació"
 
 msgctxt "field:stock.location.silo-stock.location,create_uid:"
 msgid "Create User"
-msgstr "Usuari creació"
+msgstr "Usuari de creació"
 
 msgctxt "field:stock.location.silo-stock.location,id:"
 msgid "ID"
@@ -2925,15 +2925,15 @@ msgstr "Nom"
 
 msgctxt "field:stock.location.silo-stock.location,silo:"
 msgid "Silo"
-msgstr "Silo"
+msgstr "Sitja"
 
 msgctxt "field:stock.location.silo-stock.location,write_date:"
 msgid "Write Date"
-msgstr "Data modificació"
+msgstr "Data de modificació"
 
 msgctxt "field:stock.location.silo-stock.location,write_uid:"
 msgid "Write User"
-msgstr "Usuari modificació"
+msgstr "Usuari de modificació"
 
 msgctxt "field:stock.lot,animal:"
 msgid "Animal"
@@ -2945,7 +2945,7 @@ msgstr "Grup"
 
 msgctxt "field:stock.lot,animal_type:"
 msgid "Animal Type"
-msgstr "Tipus animal"
+msgstr "Tipus d'animal"
 
 msgctxt "field:stock.lot-farm.animal,animal:"
 msgid "Animal"
@@ -2953,11 +2953,11 @@ msgstr "Animal"
 
 msgctxt "field:stock.lot-farm.animal,create_date:"
 msgid "Create Date"
-msgstr "Data creació"
+msgstr "Data de creació"
 
 msgctxt "field:stock.lot-farm.animal,create_uid:"
 msgid "Create User"
-msgstr "Usuari creació"
+msgstr "Usuari de creació"
 
 msgctxt "field:stock.lot-farm.animal,id:"
 msgid "ID"
@@ -2973,11 +2973,11 @@ msgstr "Nom"
 
 msgctxt "field:stock.lot-farm.animal,write_date:"
 msgid "Write Date"
-msgstr "Data modificació"
+msgstr "Data de modificació"
 
 msgctxt "field:stock.lot-farm.animal,write_uid:"
 msgid "Write User"
-msgstr "Usuari modificació"
+msgstr "Usuari de modificació"
 
 msgctxt "field:stock.lot-farm.animal.group,animal_group:"
 msgid "Animal Group"
@@ -2985,11 +2985,11 @@ msgstr "Grup d'animals"
 
 msgctxt "field:stock.lot-farm.animal.group,create_date:"
 msgid "Create Date"
-msgstr "Data creació"
+msgstr "Data de creació"
 
 msgctxt "field:stock.lot-farm.animal.group,create_uid:"
 msgid "Create User"
-msgstr "Usuari creació"
+msgstr "Usuari de creació"
 
 msgctxt "field:stock.lot-farm.animal.group,id:"
 msgid "ID"
@@ -3005,53 +3005,64 @@ msgstr "Nom"
 
 msgctxt "field:stock.lot-farm.animal.group,write_date:"
 msgid "Write Date"
-msgstr "Data modificació"
+msgstr "Data de modificació"
 
 msgctxt "field:stock.lot-farm.animal.group,write_uid:"
 msgid "Write User"
-msgstr "Usuari modificació"
+msgstr "Usuari de modificació"
 
 msgctxt "help:farm.abort.event,employee:"
 msgid "Employee that did the job."
-msgstr "Empleat que fa la feina."
+msgstr "Empleat que ha fet la feina."
 
 msgctxt "help:farm.animal,arrival_date:"
 msgid ""
 "The date this animal arrived (if it was purchased) or when it was born."
 msgstr ""
+"Data d'arribada de l'animal si es va comprar, o data de naixement si va "
+"néixer a la granja."
 
 msgctxt "help:farm.animal,days_from_farrowing:"
 msgid "Number of days from last farrowing. -1 if there isn't any farrowing."
 msgstr ""
+"Nombre de dies des de l'últim part. El valor -1 indica que no hi ha hagut "
+"cap part."
 
 msgctxt "help:farm.animal,days_from_insemination:"
 msgid ""
 "Number of days from last insemination. -1 if there isn't any insemination."
 msgstr ""
+"Nombre de dies des de l'última inseminació. El valor -1 indica que no hi ha "
+"hagut cap inseminació."
 
 msgctxt "help:farm.animal,first_mating:"
 msgid "Date of first mating. This will change the status of the sow to \"mated\""
 msgstr ""
+"Data de la primera inseminació. L'estat de la truja passarà a «Inseminada»."
 
 msgctxt "help:farm.animal,initial_location:"
 msgid ""
 "The Location where the animal was reached or where it was allocated when it was purchased.\n"
 "It is used as historical information and to get Serial Number."
 msgstr ""
+"Ubicació on va néixer l'animal o a la qual es va assignar en comprar-lo.\n"
+"S'utilitza com a informació històrica i per obtenir el número de sèrie."
 
 msgctxt "help:farm.animal,location:"
 msgid "Indicates where the animal currently resides."
-msgstr ""
+msgstr "Indica on es troba actualment l'animal."
 
 msgctxt "help:farm.animal,origin:"
 msgid ""
 "Raised means that this animal was born in the farm. Otherwise, it was "
 "purchased."
 msgstr ""
+"«Criat» indica que l'animal va néixer a la granja. En cas contrari, es va "
+"comprar."
 
 msgctxt "help:farm.animal,removal_date:"
 msgid "Get information from the corresponding removal event."
-msgstr ""
+msgstr "La informació s'obté de l'esdeveniment de baixa corresponent."
 
 msgctxt "help:farm.animal,state:"
 msgid ""
@@ -3059,186 +3070,226 @@ msgid ""
 "for breeding sows. The status change is event driven: arrival date, entry "
 "date mating event and removal event"
 msgstr ""
+"Segons les normes de producció i finances de l'NPPC, les truges "
+"reproductores poden tenir quatre estats. L'estat varia segons les dates "
+"d'arribada i d'entrada, la inseminació i la baixa."
 
 msgctxt "help:farm.animal.female_cycle,days_between_farrowing_weaning:"
 msgid "Number of days between Farrowing and Weaning."
-msgstr ""
+msgstr "Nombre de dies entre el part i el deslletament."
 
 msgctxt "help:farm.animal.female_cycle,days_between_weaning_and_insemination:"
 msgid "Number of days between previous weaning and first insemination."
-msgstr ""
+msgstr "Nombre de dies entre el deslletament previ i la primera inseminació."
 
 msgctxt "help:farm.animal.female_cycle,fostered:"
 msgid ""
 "Diference between Fostered Input and Output. A negative number means that he"
 " has given more than taken."
 msgstr ""
+"Diferència entre les cries adoptades i les donades en adopció. Un valor "
+"negatiu indica que se n'han donat més de les que s'han adoptat."
 
 msgctxt "help:farm.animal.female_cycle,pregnant:"
 msgid ""
 "A female will be considered pregnant if there are more than one diagnosis "
 "and the last one has a positive result."
 msgstr ""
+"Es considera que una femella està prenyada si té més d'un diagnòstic i "
+"l'últim és positiu."
 
 msgctxt "help:farm.animal.female_cycle,removed:"
 msgid ""
 "Number of removed animals from Produced Group. Diference between born live "
 "and weaned, computing Fostered diference."
 msgstr ""
+"Nombre de baixes del grup de cries. Es calcula restant els animals "
+"deslletats dels nascuts vius i tenint en compte el saldo d'adopcions."
 
 msgctxt "help:farm.animal.group,arrival_date:"
 msgid "The date this group arrived (if it was purchased) or when it was born."
 msgstr ""
+"Data d'arribada del grup si es va comprar, o data de naixement dels animals "
+"si van néixer a la granja."
 
 msgctxt "help:farm.animal.group,farms:"
 msgid "Farms where this group can be found. It is used for access management."
 msgstr ""
+"Granges on es pot trobar aquest grup d'animals. S'utilitzen per gestionar "
+"els permisos d'accés."
 
 msgctxt "help:farm.animal.group,initial_location:"
 msgid ""
 "The Location where the group was reached or where it was allocated when it was purchased.\n"
 "It is used as historical information and to get Serial Number."
 msgstr ""
+"Ubicació on es va crear el grup o a la qual es va assignar en comprar-lo.\n"
+"S'utilitza com a informació històrica i per obtenir el número de sèrie."
 
 msgctxt "help:farm.animal.group,initial_quantity:"
 msgid ""
 "The number of animals in group when it was reached or purchased.\n"
 "It is used as historical information and to create the initial move."
 msgstr ""
+"Nombre d'animals del grup quan es va crear o comprar.\n"
+"S'utilitza com a informació històrica i per crear el moviment inicial."
 
 msgctxt "help:farm.animal.group,origin:"
 msgid ""
 "Raised means that this group was born in the farm. Otherwise, it was "
 "purchased."
 msgstr ""
+"«Criat» indica que els animals del grup van néixer a la granja. En cas "
+"contrari, es van comprar."
 
 msgctxt "help:farm.create_female.start,last_cycle_active:"
 msgid "If marked the moves for the last cycle will be created."
-msgstr "Si es marca es crearan els movimiments de l'ultim cicle."
+msgstr "Si es marca, es crearan els moviments de l'últim cicle."
 
 msgctxt "help:farm.event,employee:"
 msgid "Employee that did the job."
-msgstr "Empleat que fa la feina."
+msgstr "Empleat que ha fet la feina."
 
 msgctxt "help:farm.event.order,employee:"
 msgid "Employee that did the job."
-msgstr "Empleat que fa la feina."
+msgstr "Empleat que ha fet la feina."
 
 msgctxt "help:farm.farrowing.event,employee:"
 msgid "Employee that did the job."
-msgstr "Empleat que fa la feina."
+msgstr "Empleat que ha fet la feina."
 
 msgctxt "help:farm.feed.animal_location_date,inventory_qty:"
 msgid "Number of Inventories which include this date."
-msgstr ""
+msgstr "Nombre d'inventaris que inclouen aquesta data."
 
 msgctxt "help:farm.feed.event,employee:"
 msgid "Employee that did the job."
-msgstr "Empleat que fa la feina."
+msgstr "Empleat que ha fet la feina."
 
 msgctxt "help:farm.feed.event,end_date:"
 msgid ""
 "End date of the period in which the given quantity of product was consumed. "
 "It is the date of event's timestamp."
 msgstr ""
+"Data final del període en què s'ha consumit la quantitat de producte "
+"indicada. Coincideix amb la data de l'esdeveniment."
 
 msgctxt "help:farm.feed.event,feed_inventory:"
 msgid "The inventory that generated this event automatically."
-msgstr ""
+msgstr "L'inventari que ha generat aquest esdeveniment automàticament."
 
 msgctxt "help:farm.feed.event,start_date:"
 msgid ""
 "Start date of the period in which the given quantity of product was "
 "consumed."
 msgstr ""
+"Data inicial del període en què s'ha consumit la quantitat de producte "
+"especificada."
 
 msgctxt "help:farm.foster.event,employee:"
 msgid "Employee that did the job."
-msgstr "Empleat que fa la feina."
+msgstr "Empleat que ha fet la feina."
 
 msgctxt "help:farm.foster.event,quantity:"
 msgid "If this quantity is negative it is a Foster Out."
-msgstr ""
+msgstr "Si la quantitat és negativa, les cries es donen en adopció."
 
 msgctxt "help:farm.insemination.event,employee:"
 msgid "Employee that did the job."
-msgstr "Empleat que fa la feina."
+msgstr "Empleat que ha fet la feina."
 
 msgctxt "help:farm.medication.event,employee:"
 msgid "Employee that did the job."
-msgstr "Empleat que fa la feina."
+msgstr "Empleat que ha fet la feina."
 
 msgctxt "help:farm.medication.event,end_date:"
 msgid ""
 "End date of the period in which the given quantity of product was consumed. "
 "It is the date of event's timestamp."
 msgstr ""
+"Data final del període en què s'ha consumit la quantitat de producte "
+"indicada. Coincideix amb la data de l'esdeveniment."
 
 msgctxt "help:farm.medication.event,start_date:"
 msgid ""
 "Start date of the period in which the given quantity of product was "
 "consumed."
 msgstr ""
+"Data inicial del període en què s'ha consumit la quantitat de producte "
+"especificada."
 
 msgctxt "help:farm.move.event,employee:"
 msgid "Employee that did the job."
-msgstr "Empleat que fa la feina."
+msgstr "Empleat que ha fet la feina."
 
 msgctxt "help:farm.move.event,unit_price:"
 msgid "Unitary cost of Animal or Group for analytical accounting."
-msgstr ""
+msgstr "Cost unitari de l'animal o grup per a la comptabilitat analítica."
 
 msgctxt "help:farm.pregnancy_diagnosis.event,employee:"
 msgid "Employee that did the job."
-msgstr "Empleat que fa la feina."
+msgstr "Empleat que ha fet la feina."
 
 msgctxt "help:farm.removal.event,employee:"
 msgid "Employee that did the job."
-msgstr "Empleat que fa la feina."
+msgstr "Empleat que ha fet la feina."
 
 msgctxt "help:farm.semen_extraction.dose,semen_qty:"
 msgid "Total quantity of semen in the dose (expressed in Formula UoM)."
 msgstr ""
+"Quantitat total de semen de la dosi, expressada en la unitat de mesura de la"
+" fórmula."
 
 msgctxt "help:farm.semen_extraction.event,dose_calculated_units:"
 msgid ""
 "Calculates the number of doses based on Container (BoM) and Semen Produced Qty. The quantity is expressed in the UoM of the Container.\n"
 "You have to save the event to see this calculated value."
 msgstr ""
+"Calcula el nombre de dosis a partir de l'envàs (llista de materials) i la quantitat de semen produïda. La quantitat s'expressa en la unitat de mesura de l'envàs.\n"
+"Desa l'esdeveniment per veure el valor calculat."
 
 msgctxt "help:farm.semen_extraction.event,dose_location:"
 msgid "Destination location of semen doses"
-msgstr ""
+msgstr "Ubicació de destinació de les dosis de semen"
 
 msgctxt "help:farm.semen_extraction.event,doses_semen_qty:"
 msgid ""
 "Total quantity of semen in the doses of list (expressed in the UoM of the "
 "formula)."
 msgstr ""
+"Quantitat total de semen de les dosis de la llista, expressada en la unitat "
+"de mesura de la fórmula."
 
 msgctxt "help:farm.semen_extraction.event,employee:"
 msgid "Employee that did the job."
-msgstr "Empleat que fa la feina."
+msgstr "Empleat que ha fet la feina."
 
 msgctxt "help:farm.semen_extraction.event,formula_result:"
 msgid "Value calculated by the formula of Quality Test."
-msgstr ""
+msgstr "Valor calculat amb la fórmula de la prova de qualitat."
 
 msgctxt "help:farm.semen_extraction.event,semen_calculated_qty:"
 msgid ""
 "The theorical amount of mixture of semen produced (in UoM of the formula), "
 "calculated from the amount extracted and the value of the formula."
 msgstr ""
+"Quantitat teòrica de barreja de semen produïda, expressada en la unitat de "
+"mesura de la fórmula. Es calcula a partir de la quantitat extreta i del "
+"valor de la fórmula."
 
 msgctxt "help:farm.semen_extraction.event,semen_qty:"
 msgid "The amount of mixture of semen produced (in the UoM of formula)"
 msgstr ""
+"Quantitat de barreja de semen produïda, expressada en la unitat de mesura de"
+" la fórmula."
 
 msgctxt "help:farm.semen_extraction.event,semen_remaining_qty:"
 msgid ""
 "The remaining quantity of semen of the specified doses (expressed in the UoM"
 " of the formula)."
 msgstr ""
+"Quantitat de semen que sobra després de preparar les dosis indicades, "
+"expressada en la unitat de mesura de la fórmula."
 
 msgctxt "help:farm.semen_extraction.event,solvent_calculated_qty:"
 msgid ""
@@ -3246,14 +3297,17 @@ msgid ""
 " formula), calculated from the amount extracted and the value of the "
 "formula."
 msgstr ""
+"Quantitat teòrica de diluent que cal afegir al semen extret, expressada en "
+"la unitat de mesura de la fórmula. Es calcula a partir de la quantitat "
+"extreta i del valor de la fórmula."
 
 msgctxt "help:farm.semen_extraction.event,untreated_semen_qty:"
 msgid "The amount of untreated semen taken from male."
-msgstr ""
+msgstr "La quantitat de semen sense tractar obtinguda del mascle."
 
 msgctxt "help:farm.specie,events:"
 msgid "Type of events available for this specie"
-msgstr ""
+msgstr "Tipus d'esdeveniments disponibles per a aquesta espècie"
 
 msgctxt "help:farm.specie,female_enabled:"
 msgid ""
@@ -3261,10 +3315,13 @@ msgid ""
 " don't want it, uncheck and put a generic product or other type of animal "
 "because it is required."
 msgstr ""
+"Marca aquesta opció per generar els menús de gestió d'aquest tipus d'animal."
+" Si la desmarques, indica un producte genèric o d'un altre tipus d'animal, "
+"ja que el producte és obligatori."
 
 msgctxt "help:farm.specie,foster_location:"
 msgid "Virtual location where fostered animals are moved to."
-msgstr ""
+msgstr "Ubicació virtual on es mouran els animals donats en adopció."
 
 msgctxt "help:farm.specie,group_enabled:"
 msgid ""
@@ -3272,6 +3329,9 @@ msgid ""
 " don't want it, uncheck and put a generic product or other type of animal "
 "because it is required."
 msgstr ""
+"Marca aquesta opció per generar els menús de gestió d'aquest tipus d'animal."
+" Si la desmarques, indica un producte genèric o d'un altre tipus d'animal, "
+"ja que el producte és obligatori."
 
 msgctxt "help:farm.specie,individual_enabled:"
 msgid ""
@@ -3279,10 +3339,13 @@ msgid ""
 " don't want it, uncheck and put a generic product or other type of animal "
 "because it is required."
 msgstr ""
+"Marca aquesta opció per generar els menús de gestió d'aquest tipus d'animal."
+" Si la desmarques, indica un producte genèric o d'un altre tipus d'animal, "
+"ja que el producte és obligatori."
 
 msgctxt "help:farm.specie,lost_found_location:"
 msgid "Virtual location where lost or found animals are moved to."
-msgstr ""
+msgstr "Ubicació virtual on es traslladen els animals perduts o trobats."
 
 msgctxt "help:farm.specie,male_enabled:"
 msgid ""
@@ -3290,32 +3353,37 @@ msgid ""
 " don't want it, uncheck and put a generic product or other type of animal "
 "because it is required."
 msgstr ""
+"Marca aquesta opció per generar els menús de gestió d'aquest tipus d'animal."
+" Si la desmarques, indica un producte genèric o d'un altre tipus d'animal, "
+"ja que el producte és obligatori."
 
 msgctxt "help:farm.specie,name:"
 msgid "Name of the specie. ie. \"Pig\""
-msgstr ""
+msgstr "Nom de l'espècie. Per exemple, «Porc»."
 
 msgctxt "help:farm.specie,removed_location:"
 msgid "Virtual location where removed animals are moved to."
-msgstr ""
+msgstr "Ubicació virtual on es traslladen els animals donats de baixa."
 
 msgctxt "help:farm.specie,semen_product:"
 msgid ""
 "Product for the mixture of semen to raise the expected quality.\n"
 "It is used in the Production lots produced in the Extraction Events and in the BoM containers for doses used in deliveries to farms for inseminations."
 msgstr ""
+"Producte per a la barreja de semen que permet obtenir la qualitat prevista.\n"
+"S'utilitza en la producció dels lots de semen de les extraccions i en les llistes de materials dels envasos de les dosis que es lliuren a les granges per a les inseminacions."
 
 msgctxt "help:farm.specie.farm_line,event_order_sequence:"
 msgid "Sequence used for the Event Orders in this farm."
-msgstr ""
+msgstr "Seqüència de les ordres d'esdeveniments d'aquesta granja."
 
 msgctxt "help:farm.specie.farm_line,female_sequence:"
 msgid "Sequence used for female production lots and animals."
-msgstr ""
+msgstr "Seqüència de les femelles i dels seus lots de producció."
 
 msgctxt "help:farm.specie.farm_line,group_sequence:"
 msgid "Sequence used for group production lots and animals."
-msgstr ""
+msgstr "Seqüència dels grups d'animals i dels seus lots de producció."
 
 msgctxt "help:farm.specie.farm_line,has_female:"
 msgid "In this farm there are females."
@@ -3327,7 +3395,7 @@ msgstr "En aquesta granja hi ha grups."
 
 msgctxt "help:farm.specie.farm_line,has_individual:"
 msgid "In this farm there are individuals."
-msgstr ""
+msgstr "En aquesta granja hi ha individus."
 
 msgctxt "help:farm.specie.farm_line,has_male:"
 msgid "In this farm there are males."
@@ -3335,127 +3403,139 @@ msgstr "En aquesta granja hi ha mascles."
 
 msgctxt "help:farm.specie.farm_line,individual_sequence:"
 msgid "Sequence used for individual lots and animals."
-msgstr ""
+msgstr "Seqüència dels animals individuals i dels seus lots."
 
 msgctxt "help:farm.specie.farm_line,male_sequence:"
 msgid "Sequence used for male lots and animals."
-msgstr ""
+msgstr "Seqüència dels mascles i dels seus lots."
 
 msgctxt "help:farm.transformation.event,employee:"
 msgid "Employee that did the job."
-msgstr "Empleat que fa la feina."
+msgstr "Empleat que ha fet la feina."
 
 msgctxt "help:farm.transformation.event,to_animal_group:"
 msgid ""
 "Select a Destination Group if you want to add the transformed animals to "
 "this group. To create a new group leave it empty."
 msgstr ""
+"Selecciona un grup de destinació per afegir-hi els animals transformats. Per"
+" crear un grup nou, deixa el camp buit."
 
 msgctxt "help:farm.weaning.event,employee:"
 msgid "Employee that did the job."
-msgstr "Empleat que fa la feina."
+msgstr "Empleat que ha fet la feina."
 
 msgctxt "help:farm.weaning.event,weaned_group:"
 msgid ""
 "Group in which weaned animals should be added to. If left blank they will "
 "keep the same group."
 msgstr ""
+"Grup al qual s'afegiran els animals deslletats. Si deixes el camp buit, es "
+"mantindran en el mateix grup."
 
 msgctxt "help:product.template,farrowing_price:"
 msgid ""
 "Unitary cost for farrowing events. It's only used when the product is a "
 "group product of a farm specie."
 msgstr ""
+"Cost unitari dels parts. Només s'aplica si el producte és el que s'ha "
+"definit per als grups d'animals d'una espècie de la granja."
 
 msgctxt "help:product.template,weaning_price:"
 msgid ""
 "Unitary cost for weaning events. It's only used when the product is a group "
 "product of a farm specie."
 msgstr ""
+"Cost unitari dels deslletaments. Només s'aplica si el producte és el que "
+"s'ha definit per als grups d'animals d'una espècie de la granja."
 
 msgctxt "help:res.user,farms:"
 msgid ""
 "Farms to which this user is assigned. Determine animals that he/she can "
 "manage."
 msgstr ""
+"Les granges assignades a aquest usuari determinen quins animals pot "
+"gestionar."
 
 msgctxt "help:stock.location,locations_to_fed:"
 msgid ""
 "Indicates the locations the silo feeds. Note that this will only be a "
 "default value."
 msgstr ""
+"Indica les ubicacions a les quals aquesta sitja subministra pinso. Aquestes "
+"ubicacions només es faran servir com a valor predeterminat."
 
 msgctxt "help:stock.location,silo:"
 msgid "Indicates that the location is a silo."
-msgstr ""
+msgstr "Indica si la ubicació és una sitja."
 
 msgctxt "model:farm.abort.event,name:"
 msgid "Farm Abort Event"
-msgstr ""
+msgstr "Esdeveniment d'avortament"
 
 msgctxt "model:farm.abort.event-farm.animal.female_cycle,name:"
 msgid "Abort Event - Female Cycle"
-msgstr ""
+msgstr "Esdeveniment d'avortament - Cicle de la femella"
 
 msgctxt "model:farm.animal,name:"
 msgid "Farm Animal"
-msgstr ""
+msgstr "Animal de granja"
 
 msgctxt "model:farm.animal-farm.tag,name:"
 msgid "Animal - Tag"
-msgstr ""
+msgstr "Animal - Etiqueta"
 
 msgctxt "model:farm.animal.female_cycle,name:"
 msgid "Farm Female Cycle"
-msgstr ""
+msgstr "Cicle de la femella"
 
 msgctxt "model:farm.animal.group,name:"
 msgid "Group of Farm Animals"
-msgstr ""
+msgstr "Grup d'animals"
 
 msgctxt "model:farm.animal.group-farm.tag,name:"
 msgid "Animal Group - Tag"
-msgstr ""
+msgstr "Grup d'animals - Etiqueta"
 
 msgctxt "model:farm.animal.group.weight,name:"
 msgid "Farm Animal Group Weight Record"
-msgstr ""
+msgstr "Registre de pes del grup d'animals"
 
 msgctxt "model:farm.animal.weight,name:"
 msgid "Farm Animal Weight Record"
-msgstr ""
+msgstr "Registre de pes de l'animal"
 
 msgctxt "model:farm.create_female.line,name:"
 msgid "Create Female Line"
-msgstr ""
+msgstr "Línia de creació de femelles"
 
 msgctxt "model:farm.create_female.start,name:"
 msgid "Create Female Start"
-msgstr "Inici crea femella"
+msgstr "Inici de la creació de femelles"
 
 msgctxt "model:farm.event,name:"
 msgid "Event"
-msgstr ""
+msgstr "Esdeveniment"
 
 msgctxt "model:farm.event.order,name:"
 msgid "Farm Events Work Order"
-msgstr ""
+msgstr "Ordre de treball d'esdeveniments de granja"
 
 msgctxt "model:farm.farrowing.event,name:"
 msgid "Farm Farrowing Event"
-msgstr ""
+msgstr "Esdeveniment de part"
 
 msgctxt "model:farm.farrowing.event-farm.animal.female_cycle,name:"
 msgid "Farrowing Event - Female Cycle"
-msgstr ""
+msgstr "Esdeveniment de part - Cicle de la femella"
 
 msgctxt "model:farm.farrowing.event-farm.animal.group,name:"
 msgid "Farrowing Event - AnimalGroup"
-msgstr ""
+msgstr "Esdeveniment de part - Grup d'animals"
 
 msgctxt "model:farm.farrowing.problem,name:"
 msgid "Farrowing Event Problem"
-msgstr ""
+msgstr "Problema en el part"
 
 msgctxt "model:farm.farrowing.problem,name:farrowing_no_problems"
 msgid "No problems"
@@ -3464,100 +3544,100 @@ msgstr "Sense problemes"
 msgctxt ""
 "model:farm.farrowing.problem,name:farrowing_problem_extreme_difficulty"
 msgid "Extreme difficulty"
-msgstr ""
+msgstr "Extremadament difícil"
 
 msgctxt "model:farm.farrowing.problem,name:farrowing_problem_force_required"
 msgid "Force required"
-msgstr ""
+msgstr "Ha calgut aplicar força"
 
 msgctxt "model:farm.farrowing.problem,name:farrowing_problem_minor_problems"
 msgid "Minor problems"
-msgstr ""
+msgstr "Problemes menors"
 
 msgctxt ""
 "model:farm.farrowing.problem,name:farrowing_problem_needed_assistance"
 msgid "Needed assistance"
-msgstr ""
+msgstr "Ha calgut assistència"
 
 msgctxt "model:farm.feed.animal_location_date,name:"
 msgid "Feed Consumption per Animal, Location, and Date"
-msgstr ""
+msgstr "Consum de pinso per animal, ubicació i data"
 
 msgctxt "model:farm.feed.event,name:"
 msgid "Feed Event"
-msgstr ""
+msgstr "Esdeveniment de consum de pinso"
 
 msgctxt "model:farm.feed.inventory,name:"
 msgid "Feed Inventory"
-msgstr ""
+msgstr "Inventari de pinso"
 
 msgctxt "model:farm.feed.inventory-stock.location,name:"
 msgid "Feed Inventory - Location"
-msgstr ""
+msgstr "Inventari de pinso - Ubicació"
 
 msgctxt "model:farm.feed.provisional_inventory,name:"
 msgid "Feed Provisional Inventory"
-msgstr ""
+msgstr "Inventari provisional de pinso"
 
 msgctxt "model:farm.foster.event,name:"
 msgid "Farm Foster Event"
-msgstr ""
+msgstr "Esdeveniment d'adopció"
 
 msgctxt "model:farm.insemination.event,name:"
 msgid "Farm Insemination Event"
-msgstr ""
+msgstr "Esdeveniment d'inseminació"
 
 msgctxt "model:farm.medication.event,name:"
 msgid "Medication Event"
-msgstr ""
+msgstr "Esdeveniment de medicació"
 
 msgctxt "model:farm.move.event,name:"
 msgid "Farm Move Event"
-msgstr ""
+msgstr "Esdeveniment de moviment"
 
 msgctxt "model:farm.pregnancy_diagnosis.event,name:"
 msgid "Farm Pregnancy Diagnosis Event"
-msgstr ""
+msgstr "Esdeveniment de diagnòstic de gestació"
 
 msgctxt "model:farm.removal.event,name:"
 msgid "Farm Removal Event"
-msgstr ""
+msgstr "Esdeveniment de baixa"
 
 msgctxt "model:farm.removal.reason,name:"
 msgid "Removal Event Reason"
-msgstr ""
+msgstr "Motiu de l'esdeveniment de baixa"
 
 msgctxt "model:farm.removal.reason,name:removal_reason_digestive_process"
 msgid "Digestive Process"
-msgstr ""
+msgstr "Procés digestiu"
 
 msgctxt "model:farm.removal.reason,name:removal_reason_injury"
 msgid "Injury"
-msgstr ""
+msgstr "Lesió"
 
 msgctxt "model:farm.removal.reason,name:removal_reason_low_viability"
 msgid "Low Viability"
-msgstr ""
+msgstr "Baixa viabilitat"
 
 msgctxt "model:farm.removal.reason,name:removal_reason_other_unknown"
 msgid "Other/Unknown"
-msgstr ""
+msgstr "Altres o desconegut"
 
 msgctxt "model:farm.removal.reason,name:removal_reason_respiratory_process"
 msgid "Respiratory Process"
-msgstr ""
+msgstr "Procés respiratori"
 
 msgctxt "model:farm.removal.reason,name:removal_reason_starvation"
 msgid "Starvation"
-msgstr ""
+msgstr "Inanició"
 
 msgctxt "model:farm.removal.type,name:"
 msgid "Removal Event Type"
-msgstr ""
+msgstr "Tipus d'esdeveniment de baixa"
 
 msgctxt "model:farm.removal.type,name:removal_type_death_on_farm"
 msgid "Death on Farm"
-msgstr ""
+msgstr "Mort a la granja"
 
 msgctxt "model:farm.removal.type,name:removal_type_export"
 msgid "Export"
@@ -3565,59 +3645,59 @@ msgstr "Exporta"
 
 msgctxt "model:farm.removal.type,name:removal_type_missing"
 msgid "Missing"
-msgstr ""
+msgstr "Desaparició"
 
 msgctxt "model:farm.removal.type,name:removal_type_slaughtered"
 msgid "Slaughtered"
-msgstr ""
+msgstr "Sacrificat"
 
 msgctxt "model:farm.removal.type,name:removal_type_transferred"
 msgid "Transferred"
-msgstr ""
+msgstr "Traslladat"
 
 msgctxt "model:farm.semen_extraction.dose,name:"
 msgid "Farm Semen Extraction Dose"
-msgstr ""
+msgstr "Dosi de l'extracció de semen"
 
 msgctxt "model:farm.semen_extraction.event,name:"
 msgid "Farm Semen Extraction Event"
-msgstr ""
+msgstr "Esdeveniment d'extracció de semen"
 
 msgctxt "model:farm.semen_extraction.event-quality.test,name:"
 msgid "Semen Extraction Event - Quality Test"
-msgstr ""
+msgstr "Esdeveniment d'extracció de semen - Prova de qualitat"
 
 msgctxt "model:farm.specie,name:"
 msgid "Animal Specie"
-msgstr ""
+msgstr "Espècie"
 
 msgctxt "model:farm.specie-ir.model,name:"
 msgid "Specie - Model"
-msgstr ""
+msgstr "Espècie - Model"
 
 msgctxt "model:farm.specie.breed,name:"
 msgid "Breed of Specie"
-msgstr ""
+msgstr "Raça d'una espècie"
 
 msgctxt "model:farm.specie.farm_line,name:"
-msgid "Managed Farm of specie"
-msgstr ""
+msgid "Managed Farm of Specie"
+msgstr "Granja de l'espècie"
 
 msgctxt "model:farm.tag,name:"
 msgid "Farm Tags"
-msgstr ""
+msgstr "Etiquetes"
 
 msgctxt "model:farm.transformation.event,name:"
 msgid "Farm Transformation Event"
-msgstr ""
+msgstr "Esdeveniment de transformació"
 
 msgctxt "model:farm.weaning.event,name:"
 msgid "Farm Weaning Event"
-msgstr ""
+msgstr "Esdeveniment de deslletament"
 
 msgctxt "model:farm.weaning.event-farm.animal.female_cycle,name:"
 msgid "Weaning Event - Female Cycle"
-msgstr ""
+msgstr "Esdeveniment de deslletament - Cicle de la femella"
 
 msgctxt "model:ir.action,name:act_farm_abort_event"
 msgid "Aborts"
@@ -3633,7 +3713,7 @@ msgstr "Grup d'animals"
 
 msgctxt "model:ir.action,name:act_farm_animal_individual"
 msgid "Individuals"
-msgstr "Individuals"
+msgstr "Individus"
 
 msgctxt "model:ir.action,name:act_farm_animal_male"
 msgid "Males"
@@ -3641,7 +3721,7 @@ msgstr "Mascles"
 
 msgctxt "model:ir.action,name:act_farm_event_order"
 msgid "Work Orders"
-msgstr "Work Orders"
+msgstr "Ordres de treball"
 
 msgctxt "model:ir.action,name:act_farm_farrowing_event"
 msgid "Farrowings"
@@ -3649,31 +3729,31 @@ msgstr "Parts"
 
 msgctxt "model:ir.action,name:act_farm_farrowing_problem"
 msgid "Farrowing Problems"
-msgstr ""
+msgstr "Problemes de part"
 
 msgctxt "model:ir.action,name:act_farm_feed_animal_location_date_by_animal"
 msgid "Feed consumption by Animal"
-msgstr ""
+msgstr "Consum de pinso per animal"
 
 msgctxt "model:ir.action,name:act_farm_feed_animal_location_date_by_group"
 msgid "Feed consumption by Group"
-msgstr ""
+msgstr "Consum de pinso per grup"
 
 msgctxt "model:ir.action,name:act_farm_feed_animal_location_date_by_location"
 msgid "Feed consumption by Location"
-msgstr ""
+msgstr "Consum de pinso per ubicació"
 
 msgctxt "model:ir.action,name:act_farm_feed_event"
 msgid "Feed Events"
-msgstr "Events de pinso"
+msgstr "Esdeveniments de consum de pinso"
 
 msgctxt "model:ir.action,name:act_farm_feed_inventory"
 msgid "Inventory"
-msgstr "Inventory"
+msgstr "Inventari"
 
 msgctxt "model:ir.action,name:act_farm_feed_provisional_inventory"
 msgid "Provisional Inventory"
-msgstr "Provisional Inventory"
+msgstr "Inventari provisional"
 
 msgctxt "model:ir.action,name:act_farm_foster_event"
 msgid "Fosters"
@@ -3681,43 +3761,43 @@ msgstr "Adopcions"
 
 msgctxt "model:ir.action,name:act_farm_insemination_event"
 msgid "Inseminations"
-msgstr "Insemination"
+msgstr "Inseminacions"
 
 msgctxt "model:ir.action,name:act_farm_medication_event"
 msgid "Medications"
-msgstr "Medication Events"
+msgstr "Medicacions"
 
 msgctxt "model:ir.action,name:act_farm_move_event"
 msgid "Moves"
-msgstr "Move Events"
+msgstr "Moviments"
 
 msgctxt "model:ir.action,name:act_farm_pregnancy_diagnosis_event"
 msgid "Pregnancy Diagnosis"
-msgstr "Pregnancy Diagnosis Events"
+msgstr "Diagnòstics de gestació"
 
 msgctxt "model:ir.action,name:act_farm_removal_event"
 msgid "Removals"
-msgstr "Removal Events"
+msgstr "Baixes"
 
 msgctxt "model:ir.action,name:act_farm_removal_reason"
 msgid "Removal Reasons"
-msgstr ""
+msgstr "Motius de baixa"
 
 msgctxt "model:ir.action,name:act_farm_removal_type"
 msgid "Removal Types"
-msgstr ""
+msgstr "Tipus de baixa"
 
 msgctxt "model:ir.action,name:act_farm_semen_extraction_event"
 msgid "Semen Extractions"
-msgstr "Semen Extraction Events"
+msgstr "Extraccions de semen"
 
 msgctxt "model:ir.action,name:act_farm_specie"
 msgid "Species"
-msgstr ""
+msgstr "Espècies"
 
 msgctxt "model:ir.action,name:act_farm_specie_breed"
 msgid "Breeds"
-msgstr "Breeds"
+msgstr "Races"
 
 msgctxt "model:ir.action,name:act_farm_tag"
 msgid "Tags"
@@ -3725,11 +3805,11 @@ msgstr "Etiquetes"
 
 msgctxt "model:ir.action,name:act_farm_transformation_event"
 msgid "Transformations"
-msgstr "Transformation"
+msgstr "Transformacions"
 
 msgctxt "model:ir.action,name:act_farm_weaning_event"
 msgid "Weanings"
-msgstr "Weaning"
+msgstr "Deslletaments"
 
 msgctxt "model:ir.action,name:wizard_farm_create_female"
 msgid "Create female"
@@ -3737,15 +3817,15 @@ msgstr "Crea una femella"
 
 msgctxt "model:ir.sequence.type,name:sequence_type_animal"
 msgid "Farm Animal"
-msgstr "Farm Animal"
+msgstr "Animal de granja"
 
 msgctxt "model:ir.sequence.type,name:sequence_type_animal_group"
 msgid "Farm Animal Group"
-msgstr "Farm Animal Group"
+msgstr "Grup d'animals de granja"
 
 msgctxt "model:ir.sequence.type,name:sequence_type_event_order"
 msgid "Farm Event Order"
-msgstr "Farm Event Order"
+msgstr "Ordre d'esdeveniments de granja"
 
 msgctxt "model:ir.sequence.type,name:sequence_type_lot"
 msgid "Stock Lot"
@@ -3773,7 +3853,7 @@ msgstr "Grup d'animals"
 
 msgctxt "model:ir.ui.menu,name:menu_farm_animal_individuals"
 msgid "Individuals"
-msgstr "Individuals"
+msgstr "Individus"
 
 msgctxt "model:ir.ui.menu,name:menu_farm_animal_males"
 msgid "Males"
@@ -3785,7 +3865,7 @@ msgstr "Crea una femella"
 
 msgctxt "model:ir.ui.menu,name:menu_farm_event_order"
 msgid "Work Orders"
-msgstr "Work Orders"
+msgstr "Ordres de treball"
 
 msgctxt "model:ir.ui.menu,name:menu_farm_farrowing_event"
 msgid "Farrowings"
@@ -3793,19 +3873,19 @@ msgstr "Parts"
 
 msgctxt "model:ir.ui.menu,name:menu_farm_farrowing_problem"
 msgid "Farrowing Problems"
-msgstr "Farrowing Problems"
+msgstr "Problemes de part"
 
 msgctxt "model:ir.ui.menu,name:menu_farm_feed_event"
 msgid "Feed Events"
-msgstr "Events de pinso"
+msgstr "Esdeveniments de consum de pinso"
 
 msgctxt "model:ir.ui.menu,name:menu_farm_feed_inventory"
 msgid "Inventory"
-msgstr "Inventory"
+msgstr "Inventari"
 
 msgctxt "model:ir.ui.menu,name:menu_farm_feed_provisional_inventory"
 msgid "Provisional Inventory"
-msgstr "Provisional Inventory"
+msgstr "Inventari provisional"
 
 msgctxt "model:ir.ui.menu,name:menu_farm_foster_event"
 msgid "Fosters"
@@ -3813,67 +3893,67 @@ msgstr "Adopcions"
 
 msgctxt "model:ir.ui.menu,name:menu_farm_generic_events"
 msgid "Generic Events"
-msgstr ""
+msgstr "Esdeveniments genèrics"
 
 msgctxt "model:ir.ui.menu,name:menu_farm_insemination_event"
 msgid "Inseminations"
-msgstr "Insemination"
+msgstr "Inseminacions"
 
 msgctxt "model:ir.ui.menu,name:menu_farm_medication_event"
 msgid "Medications"
-msgstr "Medication"
+msgstr "Medicacions"
 
 msgctxt "model:ir.ui.menu,name:menu_farm_move_event"
 msgid "Moves"
-msgstr "Move"
+msgstr "Moviments"
 
 msgctxt "model:ir.ui.menu,name:menu_farm_order_females"
 msgid "Female Orders"
-msgstr "Female Orders"
+msgstr "Ordres de femelles"
 
 msgctxt "model:ir.ui.menu,name:menu_farm_order_groups"
 msgid "Groups Orders"
-msgstr "Groups Orders"
+msgstr "Ordres de grups"
 
 msgctxt "model:ir.ui.menu,name:menu_farm_order_individuals"
 msgid "Individuals Orders"
-msgstr ""
+msgstr "Ordres d'individus"
 
 msgctxt "model:ir.ui.menu,name:menu_farm_order_males"
 msgid "Male Orders"
-msgstr "Male Orders"
+msgstr "Ordres de mascles"
 
 msgctxt "model:ir.ui.menu,name:menu_farm_pregnancy_diagnosis_event"
 msgid "Pregnancy Diagnosis"
-msgstr "Pregnancy Diagnosis Events"
+msgstr "Diagnòstics de gestació"
 
 msgctxt "model:ir.ui.menu,name:menu_farm_removal_event"
 msgid "Removals"
-msgstr "Removal"
+msgstr "Baixes"
 
 msgctxt "model:ir.ui.menu,name:menu_farm_removal_reason"
 msgid "Removal Reasons"
-msgstr ""
+msgstr "Motius de baixa"
 
 msgctxt "model:ir.ui.menu,name:menu_farm_removal_type"
 msgid "Removal Types"
-msgstr ""
+msgstr "Tipus de baixa"
 
 msgctxt "model:ir.ui.menu,name:menu_farm_semen_extraction_event"
 msgid "Semen Extractions"
-msgstr "Semen Extraction"
+msgstr "Extraccions de semen"
 
 msgctxt "model:ir.ui.menu,name:menu_farm_silo_inventories"
 msgid "Silo Inventories"
-msgstr "Silo Inventories"
+msgstr "Inventaris de sitges"
 
 msgctxt "model:ir.ui.menu,name:menu_farm_specie"
 msgid "Species"
-msgstr "Species"
+msgstr "Espècies"
 
 msgctxt "model:ir.ui.menu,name:menu_farm_specie_breed"
 msgid "Breeds"
-msgstr ""
+msgstr "Races"
 
 msgctxt "model:ir.ui.menu,name:menu_farm_tag"
 msgid "Tags"
@@ -3881,15 +3961,15 @@ msgstr "Etiquetes"
 
 msgctxt "model:ir.ui.menu,name:menu_farm_transformation_event"
 msgid "Transformations"
-msgstr "Transformation"
+msgstr "Transformacions"
 
 msgctxt "model:ir.ui.menu,name:menu_farm_weaning_event"
 msgid "Weanings"
-msgstr "Weaning Events"
+msgstr "Deslletaments"
 
 msgctxt "model:ir.ui.menu,name:menu_specie_menu_template"
 msgid "Specie Menu Template"
-msgstr "Specie Menu Template"
+msgstr "Plantilla de menú de l'espècie"
 
 msgctxt "model:res.group,name:group_farm"
 msgid "Farm"
@@ -3897,7 +3977,7 @@ msgstr "Granja"
 
 msgctxt "model:res.group,name:group_farm_admin"
 msgid "Farm Administration"
-msgstr "Farm Administration"
+msgstr "Administració de granges"
 
 msgctxt "model:res.group,name:group_farm_females"
 msgid "Farm / Females"
@@ -3905,23 +3985,23 @@ msgstr "Granja / Femelles"
 
 msgctxt "model:res.group,name:group_farm_groups"
 msgid "Farm / Groups"
-msgstr "Farm / Groups"
+msgstr "Granja / Grups"
 
 msgctxt "model:res.group,name:group_farm_individuals"
 msgid "Farm / Individuals"
-msgstr "Farm / Individuals"
+msgstr "Granja / Individus"
 
 msgctxt "model:res.group,name:group_farm_males"
 msgid "Farm / Males"
-msgstr "Farm / Males"
+msgstr "Granja / Mascles"
 
 msgctxt "model:res.user-stock.location,name:"
 msgid "User - Location"
-msgstr "User - Location"
+msgstr "Usuari - Ubicació"
 
 msgctxt "model:stock.location.silo-stock.location,name:"
 msgid "Silo - Location"
-msgstr "Silo - Location"
+msgstr "Sitja - Ubicació"
 
 msgctxt "model:stock.lot-farm.animal,name:"
 msgid "Lot - Animal"
@@ -3929,7 +4009,7 @@ msgstr "Lot - Animal"
 
 msgctxt "model:stock.lot-farm.animal.group,name:"
 msgid "Lot - Animal Group"
-msgstr "Lot - Animal Group"
+msgstr "Lot - Grup d'animals"
 
 msgctxt "selection:farm.abort.event,animal_type:"
 msgid "Female"
@@ -3965,15 +4045,15 @@ msgstr "En lactància"
 
 msgctxt "selection:farm.animal,current_cycle_state:"
 msgid "Mated"
-msgstr "Mated"
+msgstr "Inseminada"
 
 msgctxt "selection:farm.animal,current_cycle_state:"
 msgid "Pregnant"
-msgstr "Embarasada"
+msgstr "Prenyada"
 
 msgctxt "selection:farm.animal,current_cycle_state:"
 msgid "Unmated"
-msgstr "Unmated"
+msgstr "Sense inseminar"
 
 msgctxt "selection:farm.animal,origin:"
 msgid "Purchased"
@@ -3981,7 +4061,7 @@ msgstr "Comprat"
 
 msgctxt "selection:farm.animal,origin:"
 msgid "Raised"
-msgstr "Raised"
+msgstr "Criat"
 
 msgctxt "selection:farm.animal,purpose:"
 msgid ""
@@ -3989,7 +4069,7 @@ msgstr ""
 
 msgctxt "selection:farm.animal,purpose:"
 msgid "Replacement"
-msgstr "Replacement"
+msgstr "Reposició"
 
 msgctxt "selection:farm.animal,purpose:"
 msgid "Sale"
@@ -4009,7 +4089,7 @@ msgstr "Mascle"
 
 msgctxt "selection:farm.animal,sex:"
 msgid "Undetermined"
-msgstr "Undetermined"
+msgstr "Indeterminat"
 
 msgctxt "selection:farm.animal,state:"
 msgid ""
@@ -4017,19 +4097,19 @@ msgstr ""
 
 msgctxt "selection:farm.animal,state:"
 msgid "Mated"
-msgstr "Mated"
+msgstr "Inseminada"
 
 msgctxt "selection:farm.animal,state:"
 msgid "Prospective"
-msgstr "Prospective"
+msgstr "Candidata"
 
 msgctxt "selection:farm.animal,state:"
 msgid "Removed"
-msgstr "Removed"
+msgstr "Donada de baixa"
 
 msgctxt "selection:farm.animal,state:"
 msgid "Unmated"
-msgstr "Unmated"
+msgstr "Sense inseminar"
 
 msgctxt "selection:farm.animal,type:"
 msgid "Female"
@@ -4049,15 +4129,15 @@ msgstr "En lactància"
 
 msgctxt "selection:farm.animal.female_cycle,state:"
 msgid "Mated"
-msgstr "Mated"
+msgstr "Inseminada"
 
 msgctxt "selection:farm.animal.female_cycle,state:"
 msgid "Pregnant"
-msgstr "Embarasada"
+msgstr "Prenyada"
 
 msgctxt "selection:farm.animal.female_cycle,state:"
 msgid "Unmated"
-msgstr "Unmated"
+msgstr "Sense inseminar"
 
 msgctxt "selection:farm.animal.group,origin:"
 msgid "Purchased"
@@ -4065,7 +4145,7 @@ msgstr "Comprat"
 
 msgctxt "selection:farm.animal.group,origin:"
 msgid "Raised"
-msgstr "Raised"
+msgstr "Criat"
 
 msgctxt "selection:farm.create_female.start,origin:"
 msgid "Purchased"
@@ -4073,7 +4153,7 @@ msgstr "Comprat"
 
 msgctxt "selection:farm.create_female.start,origin:"
 msgid "Raised"
-msgstr "Raised"
+msgstr "Criat"
 
 msgctxt "selection:farm.event,animal_type:"
 msgid "Female"
@@ -4133,15 +4213,15 @@ msgstr "Inseminacions"
 
 msgctxt "selection:farm.event.order,event_type:"
 msgid "Medications"
-msgstr "Medication"
+msgstr "Medicacions"
 
 msgctxt "selection:farm.event.order,event_type:"
 msgid "Pregnancy Diagnosis"
-msgstr "Pregnancy Diagnosis"
+msgstr "Diagnòstic de gestació"
 
 msgctxt "selection:farm.event.order,event_type:"
 msgid "Weanings"
-msgstr "Weanings"
+msgstr "Deslletaments"
 
 msgctxt "selection:farm.farrowing.event,animal_type:"
 msgid "Female"
@@ -4337,11 +4417,11 @@ msgstr ""
 
 msgctxt "selection:farm.move.event,weight_record:"
 msgid "Animal Weight"
-msgstr "Animal Weight"
+msgstr "Pes de l'animal"
 
 msgctxt "selection:farm.move.event,weight_record:"
 msgid "Group Weight"
-msgstr "Group Weight"
+msgstr "Pes del grup"
 
 msgctxt "selection:farm.pregnancy_diagnosis.event,animal_type:"
 msgid "Female"
@@ -4365,11 +4445,11 @@ msgstr "Negatiu"
 
 msgctxt "selection:farm.pregnancy_diagnosis.event,result:"
 msgid "Non conclusive"
-msgstr "Non conclusive"
+msgstr "No concloent"
 
 msgctxt "selection:farm.pregnancy_diagnosis.event,result:"
 msgid "Observed not Pregnant"
-msgstr "Observed not Pregnant"
+msgstr "S'ha observat que no està prenyada"
 
 msgctxt "selection:farm.pregnancy_diagnosis.event,result:"
 msgid "Positive"
@@ -4509,15 +4589,15 @@ msgstr "Mascle"
 
 msgctxt "view:farm.animal.female_cycle:"
 msgid "Events"
-msgstr "Events"
+msgstr "Esdeveniments"
 
 msgctxt "view:farm.animal.female_cycle:"
 msgid "Female Cycle"
-msgstr "Cicle de femella"
+msgstr "Cicle de la femella"
 
 msgctxt "view:farm.animal.female_cycle:"
 msgid "Female Cycles"
-msgstr "Cicles de femella"
+msgstr "Cicles de la femella"
 
 msgctxt "view:farm.animal.group.weight:"
 msgid "Weight"
@@ -4557,7 +4637,7 @@ msgstr "Animal"
 
 msgctxt "view:farm.animal:"
 msgid "Animals"
-msgstr "Animal"
+msgstr "Animals"
 
 msgctxt "view:farm.animal:"
 msgid "General"
@@ -4573,11 +4653,11 @@ msgstr "Pesos"
 
 msgctxt "view:farm.create_female.line:"
 msgid "Female Cycle"
-msgstr "Cicle de femella"
+msgstr "Cicle de la femella"
 
 msgctxt "view:farm.create_female.start:"
 msgid "Create Female"
-msgstr "Crea femella"
+msgstr "Crea una femella"
 
 msgctxt "view:farm.event.order:"
 msgid "Confirm"
@@ -4585,39 +4665,39 @@ msgstr "Confirma"
 
 msgctxt "view:farm.event.order:"
 msgid "Work Order"
-msgstr "Work Order"
+msgstr "Ordre de treball"
 
 msgctxt "view:farm.event.order:"
 msgid "Work Orders"
-msgstr "Work Orders"
+msgstr "Ordres de treball"
 
 msgctxt "view:farm.event:"
 msgid "Are you sure to validate this event?"
-msgstr "Are you sure to validate this event?"
+msgstr "Segur que vols validar aquest esdeveniment?"
 
 msgctxt "view:farm.event:"
 msgid "Event"
-msgstr "Event"
+msgstr "Esdeveniment"
 
 msgctxt "view:farm.event:"
 msgid "Events"
-msgstr "Events"
+msgstr "Esdeveniments"
 
 msgctxt "view:farm.event:"
 msgid "_Validate"
-msgstr "_Validate"
+msgstr "_Valida"
 
 msgctxt "view:farm.farrowing.problem:"
 msgid "Farrowing Problem"
-msgstr "Farrowing Problem"
+msgstr "Problema de part"
 
 msgctxt "view:farm.feed.animal_location_date:"
 msgid "Consumed Qty. per Animal"
-msgstr "Consumed Qty. per Animal"
+msgstr "Quantitat consumida per animal"
 
 msgctxt "view:farm.feed.animal_location_date:"
 msgid "Feed Consumption per Animal, Location and Date"
-msgstr "Feed Consumption per Animal, Location and Date"
+msgstr "Consum de pinso per animal, ubicació i data"
 
 msgctxt "view:farm.feed.inventory:"
 msgid "Confirm"
@@ -4625,7 +4705,7 @@ msgstr "Confirma"
 
 msgctxt "view:farm.feed.inventory:"
 msgid "Feed Inventory"
-msgstr "Feed Inventory"
+msgstr "Inventari de pinso"
 
 msgctxt "view:farm.feed.provisional_inventory:"
 msgid "Cancel"
@@ -4641,27 +4721,27 @@ msgstr "Esborrany"
 
 msgctxt "view:farm.feed.provisional_inventory:"
 msgid "Feed Provisional Inventory"
-msgstr "Feed Provisional Inventory"
+msgstr "Inventari provisional de pinso"
 
 msgctxt "view:farm.move.event:"
 msgid "Weight Record"
-msgstr "Weight Record"
+msgstr "Registre de pes"
 
 msgctxt "view:farm.removal.reason:"
 msgid "Removal Reason"
-msgstr "emoval Reason"
+msgstr "Motiu de baixa"
 
 msgctxt "view:farm.removal.type:"
 msgid "Removal Type"
-msgstr "Removal Type"
+msgstr "Tipus de baixa"
 
 msgctxt "view:farm.semen_extraction.dose:"
 msgid "Semen Extraction Dose"
-msgstr "Semen Extraction Dose"
+msgstr "Dosi de l'extracció de semen"
 
 msgctxt "view:farm.semen_extraction.dose:"
 msgid "Semen Extraction Doses"
-msgstr "Semen Extraction Doses"
+msgstr "Dosis de l'extracció de semen"
 
 msgctxt "view:farm.semen_extraction.event:"
 msgid "Calculate Doses"
@@ -4669,15 +4749,15 @@ msgstr "Calcula dosis"
 
 msgctxt "view:farm.semen_extraction.event:"
 msgid "Extraction & Quality Test"
-msgstr "Extraction & Quality Test"
+msgstr "Extracció i prova de qualitat"
 
 msgctxt "view:farm.semen_extraction.event:"
 msgid "Extraction data"
-msgstr "Extraction data"
+msgstr "Dades de l'extracció"
 
 msgctxt "view:farm.semen_extraction.event:"
 msgid "Generated Doses"
-msgstr "Generated Doses"
+msgstr "Dosis generades"
 
 msgctxt "view:farm.semen_extraction.event:"
 msgid "Notes"
@@ -4685,7 +4765,7 @@ msgstr "Notes"
 
 msgctxt "view:farm.semen_extraction.event:"
 msgid "Test"
-msgstr "Test"
+msgstr "Prova"
 
 msgctxt "view:farm.semen_extraction.event:"
 msgid "UoM"
@@ -4697,15 +4777,15 @@ msgstr "Raça"
 
 msgctxt "view:farm.specie.breed:"
 msgid "Breeds"
-msgstr "Breeds"
+msgstr "Races"
 
 msgctxt "view:farm.specie.farm_line:"
 msgid "Farm Line"
-msgstr "Farm Line"
+msgstr "Línia de granja"
 
 msgctxt "view:farm.specie.farm_line:"
 msgid "Farm Lines"
-msgstr "Farm Lines"
+msgstr "Línies de granja"
 
 msgctxt "view:farm.specie:"
 msgid "General"
@@ -4713,7 +4793,7 @@ msgstr "General"
 
 msgctxt "view:farm.specie:"
 msgid "Menus & Actions"
-msgstr "Menus i accions"
+msgstr "Menús i accions"
 
 msgctxt "view:farm.specie:"
 msgid "Specie"
@@ -4721,11 +4801,11 @@ msgstr "Espècie"
 
 msgctxt "view:farm.specie:"
 msgid "Species"
-msgstr "Species"
+msgstr "Espècies"
 
 msgctxt "view:farm.specie:"
 msgid "_Create Menu Entries"
-msgstr "_Create Menu Entries"
+msgstr "_Crea les entrades del menú"
 
 msgctxt "view:farm.tag:"
 msgid "Tag"
@@ -4741,7 +4821,7 @@ msgstr "Granja"
 
 msgctxt "view:stock.location:"
 msgid "Silo Configuration"
-msgstr "Configuració silo"
+msgstr "Configuració de la sitja"
 
 msgctxt "view:stock.lot:"
 msgid "Farm"
@@ -4760,5 +4840,1441 @@ msgid "Cancel"
 msgstr "Cancel·la"
 
 msgctxt "wizard_button:farm.create_female,start,result:"
+msgid "Create"
+msgstr "Crea"
+
+msgctxt "field:farm.animal,events:"
+msgid "Events"
+msgstr "Esdeveniments"
+
+msgctxt "field:farm.animal,lots:"
+msgid "Lots"
+msgstr "Lots"
+
+msgctxt "field:farm.animal.cycle.events,animal:"
+msgid "Animal"
+msgstr "Animal"
+
+msgctxt "field:farm.animal.cycle.events,cycle:"
+msgid "Cycle"
+msgstr "Cicle"
+
+msgctxt "field:farm.animal.cycle.events,event_link:"
+msgid "Event"
+msgstr "Esdeveniment"
+
+msgctxt "field:farm.animal.cycle.events,event_type:"
+msgid "Event Type"
+msgstr "Tipus d'esdeveniment"
+
+msgctxt "field:farm.animal.cycle.events,timestamp:"
+msgid "Date & Time"
+msgstr "Data i hora"
+
+msgctxt "field:farm.animal.female_cycle,observations:"
+msgid "Observations"
+msgstr "Observacions"
+
+msgctxt "field:farm.animal.group,current_location:"
+msgid "Current Location"
+msgstr "Ubicació actual"
+
+msgctxt "field:farm.event.order,removal_events:"
+msgid "Removals"
+msgstr "Baixes"
+
+msgctxt "field:farm.farrowing.event,produced_animal_type:"
+msgid "Produced Animal Type"
+msgstr "Tipus d'animal produït"
+
+msgctxt "field:farm.farrowing.event,produced_animals:"
+msgid "Produced Animals"
+msgstr "Animals produïts"
+
+msgctxt "field:farm.farrowing.event-farm.animal,animal:"
+msgid "Animal"
+msgstr "Animal"
+
+msgctxt "field:farm.farrowing.event-farm.animal,event:"
+msgid "Farrowing Event"
+msgstr "Esdeveniment de part"
+
+msgctxt "field:farm.farrowing.event-farm.animal,move:"
+msgid "Move"
+msgstr "Moviment"
+
+msgctxt "field:farm.farrowing.event-farm.animal,specie:"
+msgid "Specie"
+msgstr "Espècie"
+
+msgctxt "field:farm.move.event,to_location_warehouse:"
+msgid "Destination warehouse"
+msgstr "Magatzem de destinació"
+
+msgctxt "field:farm.reclassification.event,animal:"
+msgid "Animal"
+msgstr "Animal"
+
+msgctxt "field:farm.reclassification.event,animal_group:"
+msgid "Group"
+msgstr "Grup"
+
+msgctxt "field:farm.reclassification.event,animal_type:"
+msgid "Animal Type"
+msgstr "Tipus d'animal"
+
+msgctxt "field:farm.reclassification.event,employee:"
+msgid "Employee"
+msgstr "Empleat"
+
+msgctxt "field:farm.reclassification.event,farm:"
+msgid "Farm"
+msgstr "Granja"
+
+msgctxt "field:farm.reclassification.event,in_move:"
+msgid "Input Stock Move"
+msgstr "Moviment d'entrada"
+
+msgctxt "field:farm.reclassification.event,lot:"
+msgid "Lot"
+msgstr "Lot"
+
+msgctxt "field:farm.reclassification.event,notes:"
+msgid "Notes"
+msgstr "Notes"
+
+msgctxt "field:farm.reclassification.event,order:"
+msgid "Order"
+msgstr "Ordre"
+
+msgctxt "field:farm.reclassification.event,out_move:"
+msgid "Output Stock Move"
+msgstr "Moviment de sortida"
+
+msgctxt "field:farm.reclassification.event,reclassification_product:"
+msgid "Reclassification Product"
+msgstr "Producte de reclassificació"
+
+msgctxt "field:farm.reclassification.event,specie:"
+msgid "Specie"
+msgstr "Espècie"
+
+msgctxt "field:farm.reclassification.event,state:"
+msgid "State"
+msgstr "Estat"
+
+msgctxt "field:farm.reclassification.event,timestamp:"
+msgid "Date & Time"
+msgstr "Data i hora"
+
+msgctxt "field:farm.reclassification.event,to_location:"
+msgid "Destination"
+msgstr "Destinació"
+
+msgctxt "field:farm.reclassification.event,unit_digits:"
+msgid "Unit Digits"
+msgstr "Decimals de la unitat"
+
+msgctxt "field:farm.reclassification.event,valid_products:"
+msgid "Valid Products"
+msgstr "Productes vàlids"
+
+msgctxt "field:farm.reclassification.event,weight:"
+msgid "Weight"
+msgstr "Pes"
+
+msgctxt "field:farm.semen_extraction.event,reference:"
+msgid "Reference"
+msgstr "Referència"
+
+msgctxt "field:farm.semen_extraction.event,test_required:"
+msgid "Test Required"
+msgstr "Prova obligatòria"
+
+msgctxt "field:farm.specie,produced_animal_type:"
+msgid "Produced Animal Type"
+msgstr "Tipus d'animal produït"
+
+msgctxt "field:farm.specie,reclassification_products:"
+msgid "Reclassification Products"
+msgstr "Productes de reclassificació"
+
+msgctxt "field:farm.specie-product.product,product:"
+msgid "Product"
+msgstr "Producte"
+
+msgctxt "field:farm.specie-product.product,specie:"
+msgid "Specie"
+msgstr "Espècie"
+
+msgctxt "field:farm.weaning.event,born_alive:"
+msgid "Born Alive"
+msgstr "Nascuts vius"
+
+msgctxt "field:farm.weaning.event,casualties:"
+msgid "Casualties"
+msgstr "Baixes"
+
+msgctxt "field:farm.weaning.event,farrowing_animals:"
+msgid "Farrowing Animals"
+msgstr "Animals del part"
+
+msgctxt "field:farm.weaning.event,fostered:"
+msgid "Fostered"
+msgstr "Adoptats"
+
+msgctxt "field:farm.weaning.event,last_minute_fostered:"
+msgid "Last minute fostered"
+msgstr "Adopcions d'última hora"
+
+msgctxt "field:farm.weaning.event,produced_animal_type:"
+msgid "Produced Animal Type"
+msgstr "Tipus d'animal produït"
+
+msgctxt "field:farm.weaning.event,weaned_animals:"
+msgid "Weaned Animals"
+msgstr "Animals deslletats"
+
+msgctxt "field:farm.weaning.event-farm.animal,animal:"
+msgid "Animal"
+msgstr "Animal"
+
+msgctxt "field:farm.weaning.event-farm.animal,event:"
+msgid "Weaning Event"
+msgstr "Esdeveniment de deslletament"
+
+msgctxt "field:farm.weaning.event-farm.animal,move:"
+msgid "Move"
+msgstr "Moviment"
+
+msgctxt "field:farm.weaning.event-farm.animal,specie:"
+msgid "Specie"
+msgstr "Espècie"
+
+msgctxt "field:female.cycle.observation.start,animal:"
+msgid "Current animal"
+msgstr "Animal actual"
+
+msgctxt "field:female.cycle.observation.start,cycle:"
+msgid "Cycle"
+msgstr "Cicle"
+
+msgctxt "field:female.cycle.observation.start,observation:"
+msgid "Observation"
+msgstr "Observació"
+
+msgctxt "field:product.product,farrowing_price:"
+msgid "Farrowing Price"
+msgstr "Preu del part"
+
+msgctxt "field:product.product,production_quality_template:"
+msgid "Production Quality Template"
+msgstr "Plantilla de qualitat de producció"
+
+msgctxt "field:product.product,shipment_in_quality_template:"
+msgid "Shipment In Quality Template"
+msgstr "Plantilla de qualitat de l'albarà d'entrada"
+
+msgctxt "field:product.product,shipment_out_quality_template:"
+msgid "Shipment Out Quality Template"
+msgstr "Plantilla de qualitat de l'albarà de sortida"
+
+msgctxt "field:product.product,weaning_price:"
+msgid "Weaning Price"
+msgstr "Preu del deslletament"
+
+msgctxt "field:quality.template,document:"
+msgid "Document"
+msgstr "Document"
+
+msgctxt "help:farm.reclassification.event,employee:"
+msgid "Employee that did the job."
+msgstr "Empleat que ha fet la feina."
+
+msgctxt "help:farm.semen_extraction.event,test_required:"
+msgid "Check to require quality test"
+msgstr "Marca aquesta opció per exigir una prova de qualitat."
+
+msgctxt "help:product.product,farrowing_price:"
+msgid ""
+"Unitary cost for farrowing events. It's only used when the product is a "
+"group product of a farm specie."
+msgstr ""
+"Cost unitari dels parts. Només s'aplica si el producte és el que s'ha "
+"definit per als grups d'animals d'una espècie de la granja."
+
+msgctxt "help:product.product,weaning_price:"
+msgid ""
+"Unitary cost for weaning events. It's only used when the product is a group "
+"product of a farm specie."
+msgstr ""
+"Cost unitari dels deslletaments. Només s'aplica si el producte és el que "
+"s'ha definit per als grups d'animals d'una espècie de la granja."
+
+msgctxt "model:farm.abort.event-farm.animal.female_cycle,string:"
+msgid "Farm Abort Event - Farm Animal Female Cycle"
+msgstr "Esdeveniment d'avortament - Cicle de la femella"
+
+msgctxt "model:farm.animal,string:"
+msgid "Farm Animal"
+msgstr "Animal de granja"
+
+msgctxt "model:farm.animal-farm.tag,string:"
+msgid "Farm Animal - Farm Tag"
+msgstr "Animal - Etiqueta"
+
+msgctxt "model:farm.animal.cycle.events,name:"
+msgid "Union between female cycles and events"
+msgstr "Relació entre els cicles de les femelles i els esdeveniments"
+
+msgctxt "model:farm.animal.cycle.events,string:"
+msgid "Farm Animal Cycle Events"
+msgstr "Esdeveniments del cicle de l'animal"
+
+msgctxt "model:farm.animal.female_cycle,string:"
+msgid "Farm Animal Female Cycle"
+msgstr "Cicle de la femella"
+
+msgctxt "model:farm.animal.group,string:"
+msgid "Farm Animal Group"
+msgstr "Grup d'animals de granja"
+
+msgctxt "model:farm.animal.group-farm.tag,string:"
+msgid "Farm Animal Group - Farm Tag"
+msgstr "Grup d'animals - Etiqueta"
+
+msgctxt "model:farm.animal.group.weight,string:"
+msgid "Farm Animal Group Weight"
+msgstr "Pes del grup d'animals"
+
+msgctxt "model:farm.animal.weight,string:"
+msgid "Farm Animal Weight"
+msgstr "Pes de l'animal"
+
+msgctxt "model:farm.create_female.line,string:"
+msgid "Farm Create Female Line"
+msgstr "Línia de creació de femelles"
+
+msgctxt "model:farm.create_female.start,string:"
+msgid "Farm Create Female Start"
+msgstr "Inici de la creació de femelles"
+
+msgctxt "model:farm.event,string:"
+msgid "Farm Event"
+msgstr "Esdeveniment de granja"
+
+msgctxt "model:farm.event.order,string:"
+msgid "Farm Event Order"
+msgstr "Ordre d'esdeveniments de granja"
+
+msgctxt "model:farm.farrowing.event,string:"
+msgid "Farm Farrowing Event"
+msgstr "Esdeveniment de part"
+
+msgctxt "model:farm.farrowing.event-farm.animal,name:"
+msgid "Farrowing Event - Animal"
+msgstr "Part - Animal"
+
+msgctxt "model:farm.farrowing.event-farm.animal,string:"
+msgid "Farm Farrowing Event - Farm Animal"
+msgstr "Esdeveniment de part - Animal"
+
+msgctxt "model:farm.farrowing.event-farm.animal.female_cycle,string:"
+msgid "Farm Farrowing Event - Farm Animal Female Cycle"
+msgstr "Esdeveniment de part - Cicle de la femella"
+
+msgctxt "model:farm.farrowing.event-farm.animal.group,string:"
+msgid "Farm Farrowing Event - Farm Animal Group"
+msgstr "Esdeveniment de part - Grup d'animals"
+
+msgctxt "model:farm.farrowing.problem,string:"
+msgid "Farm Farrowing Problem"
+msgstr "Problema de part"
+
+msgctxt "model:farm.feed.animal_location_date,string:"
+msgid "Farm Feed Animal Location Date"
+msgstr "Consum de pinso per animal, ubicació i data"
+
+msgctxt "model:farm.feed.event,string:"
+msgid "Farm Feed Event"
+msgstr "Esdeveniment de consum de pinso"
+
+msgctxt "model:farm.feed.inventory,string:"
+msgid "Farm Feed Inventory"
+msgstr "Inventari de pinso"
+
+msgctxt "model:farm.feed.inventory-stock.location,string:"
+msgid "Farm Feed Inventory - Stock Location"
+msgstr "Inventari de pinso - Ubicació"
+
+msgctxt "model:farm.feed.provisional_inventory,string:"
+msgid "Farm Feed Provisional Inventory"
+msgstr "Inventari provisional de pinso"
+
+msgctxt "model:farm.reclassification.event,name:"
+msgid "Farm Reclassification Event"
+msgstr "Esdeveniment de reclassificació"
+
+msgctxt "model:farm.removal.reason,string:"
+msgid "Farm Removal Reason"
+msgstr "Motiu de baixa"
+
+msgctxt "model:farm.removal.type,string:"
+msgid "Farm Removal Type"
+msgstr "Tipus de baixa"
+
+msgctxt "model:farm.semen_extraction.dose,string:"
+msgid "Farm Semen Extraction Dose"
+msgstr "Dosi de l'extracció de semen"
+
+msgctxt "model:farm.semen_extraction.event-quality.test,string:"
+msgid "Farm Semen Extraction Event - Quality Test"
+msgstr "Esdeveniment d'extracció de semen - Prova de qualitat"
+
+msgctxt "model:farm.specie,string:"
+msgid "Farm Specie"
+msgstr "Espècie"
+
+msgctxt "model:farm.specie-ir.model,string:"
+msgid "Farm Specie - Model"
+msgstr "Espècie - Model"
+
+msgctxt "model:farm.specie-product.product,name:"
+msgid "Specie - Product"
+msgstr "Espècie - Producte"
+
+msgctxt "model:farm.specie-product.product,string:"
+msgid "Farm Specie - Product"
+msgstr "Espècie - Producte"
+
+msgctxt "model:farm.specie.breed,string:"
+msgid "Farm Specie Breed"
+msgstr "Raça de l'espècie"
+
+msgctxt "model:farm.specie.farm_line,string:"
+msgid "Farm Specie Farm Line"
+msgstr "Línia de granja de l'espècie"
+
+msgctxt "model:farm.tag,string:"
+msgid "Farm Tag"
+msgstr "Etiqueta de granja"
+
+msgctxt "model:farm.weaning.event-farm.animal,name:"
+msgid "Weaning Event - Animal"
+msgstr "Deslletament - Animal"
+
+msgctxt "model:farm.weaning.event-farm.animal,string:"
+msgid "Farm Weaning Event - Farm Animal"
+msgstr "Esdeveniment de deslletament - Animal"
+
+msgctxt "model:farm.weaning.event-farm.animal.female_cycle,string:"
+msgid "Farm Weaning Event - Farm Animal Female Cycle"
+msgstr "Esdeveniment de deslletament - Cicle de la femella"
+
+msgctxt "model:female.cycle.observation.start,name:"
+msgid "Sets the value of the observation field of a cycle"
+msgstr "Estableix el valor del camp d'observació d'un cicle."
+
+msgctxt "model:female.cycle.observation.start,string:"
+msgid "Female Cycle Observation Start"
+msgstr "Inici de l'observació del cicle de la femella"
+
+msgctxt "model:ir.action,name:act_farm_reclassification_event"
+msgid "Reclassification"
+msgstr "Reclassificació"
+
+msgctxt "model:ir.action,name:wizard_farm_cycle_observation_female"
+msgid "Update Observations"
+msgstr "Actualitza les observacions"
+
+msgctxt ""
+"model:ir.action.act_window.domain,name:act_farm_abort_event_domain_all"
+msgid "All"
+msgstr "Tots"
+
+msgctxt ""
+"model:ir.action.act_window.domain,name:act_farm_abort_event_domain_draft"
+msgid "Draft"
+msgstr "Esborrany"
+
+msgctxt ""
+"model:ir.action.act_window.domain,name:act_farm_farrowing_event_domain_all"
+msgid "All"
+msgstr "Tots"
+
+msgctxt ""
+"model:ir.action.act_window.domain,name:act_farm_farrowing_event_domain_draft"
+msgid "Draft"
+msgstr "Esborrany"
+
+msgctxt ""
+"model:ir.action.act_window.domain,name:act_farm_feed_event_domain_all"
+msgid "All"
+msgstr "Tots"
+
+msgctxt ""
+"model:ir.action.act_window.domain,name:act_farm_feed_event_domain_draft"
+msgid "Draft"
+msgstr "Esborrany"
+
+msgctxt ""
+"model:ir.action.act_window.domain,name:act_farm_feed_inventory_domain_all"
+msgid "All"
+msgstr "Tots"
+
+msgctxt ""
+"model:ir.action.act_window.domain,name:act_farm_feed_inventory_domain_draft"
+msgid "Draft"
+msgstr "Esborrany"
+
+msgctxt ""
+"model:ir.action.act_window.domain,name:act_farm_foster_event_domain_all"
+msgid "All"
+msgstr "Tots"
+
+msgctxt ""
+"model:ir.action.act_window.domain,name:act_farm_foster_event_domain_draft"
+msgid "Draft"
+msgstr "Esborrany"
+
+msgctxt ""
+"model:ir.action.act_window.domain,name:act_farm_insemination_event_domain_all"
+msgid "All"
+msgstr "Tots"
+
+msgctxt ""
+"model:ir.action.act_window.domain,name:act_farm_insemination_event_domain_draft"
+msgid "Draft"
+msgstr "Esborrany"
+
+msgctxt ""
+"model:ir.action.act_window.domain,name:act_farm_medication_event_domain_all"
+msgid "All"
+msgstr "Tots"
+
+msgctxt ""
+"model:ir.action.act_window.domain,name:act_farm_medication_event_domain_draft"
+msgid "Draft"
+msgstr "Esborrany"
+
+msgctxt ""
+"model:ir.action.act_window.domain,name:act_farm_move_event_domain_all"
+msgid "All"
+msgstr "Tots"
+
+msgctxt ""
+"model:ir.action.act_window.domain,name:act_farm_move_event_domain_draft"
+msgid "Draft"
+msgstr "Esborrany"
+
+msgctxt ""
+"model:ir.action.act_window.domain,name:act_farm_pregnancy_diagnosis_event_domain_all"
+msgid "All"
+msgstr "Tots"
+
+msgctxt ""
+"model:ir.action.act_window.domain,name:act_farm_pregnancy_diagnosis_event_domain_draft"
+msgid "Draft"
+msgstr "Esborrany"
+
+msgctxt ""
+"model:ir.action.act_window.domain,name:act_farm_reclassification_event_domain_all"
+msgid "All"
+msgstr "Tots"
+
+msgctxt ""
+"model:ir.action.act_window.domain,name:act_farm_reclassification_event_domain_draft"
+msgid "Draft"
+msgstr "Esborrany"
+
+msgctxt ""
+"model:ir.action.act_window.domain,name:act_farm_removal_event_domain_all"
+msgid "All"
+msgstr "Tots"
+
+msgctxt ""
+"model:ir.action.act_window.domain,name:act_farm_removal_event_domain_draft"
+msgid "Draft"
+msgstr "Esborrany"
+
+msgctxt ""
+"model:ir.action.act_window.domain,name:act_farm_semen_extraction_event_domain_all"
+msgid "All"
+msgstr "Tots"
+
+msgctxt ""
+"model:ir.action.act_window.domain,name:act_farm_semen_extraction_event_domain_draft"
+msgid "Draft"
+msgstr "Esborrany"
+
+msgctxt ""
+"model:ir.action.act_window.domain,name:act_farm_transformation_event_domain_all"
+msgid "All"
+msgstr "Tots"
+
+msgctxt ""
+"model:ir.action.act_window.domain,name:act_farm_transformation_event_domain_draft"
+msgid "Draft"
+msgstr "Esborrany"
+
+msgctxt ""
+"model:ir.action.act_window.domain,name:act_farm_weaning_event_domain_all"
+msgid "All"
+msgstr "Tots"
+
+msgctxt ""
+"model:ir.action.act_window.domain,name:act_farm_weaning_event_domain_draft"
+msgid "Draft"
+msgstr "Esborrany"
+
+msgctxt "model:ir.message,text:abort_before_insemination"
+msgid ""
+"Abort date \"%(abort)s\" on line \"%(line)s\" can not be before insemination"
+" date \"%(insemination)s\"."
+msgstr ""
+"La data d'avortament \"%(abort)s\" en la línia \"%(line)s\" no pot ser "
+"anterior a la data d'inseminació \"%(insemination)s\"."
+
+msgctxt "model:ir.message,text:abort_cycle_unique"
+msgid "The Female Cycle must be unique."
+msgstr "El cicle de la femella ha de ser únic."
+
+msgctxt "model:ir.message,text:abort_event_unique"
+msgid "The Abort Event must be unique."
+msgstr "L'esdeveniment d'avortament ha de ser únic."
+
+msgctxt "model:ir.message,text:abstract_invalid_date"
+msgid "The date of the event is set in the future."
+msgstr "La data de l'esdeveniment és futura."
+
+msgctxt "model:ir.message,text:already_exist_validated_removal_event"
+msgid "There are other removal validated events for the animal \"%(animal)s\"."
+msgstr "L'animal \"%(animal)s\" ja té una altra baixa validada."
+
+msgctxt "model:ir.message,text:animal_no_farm_specie_farm_line_available"
+msgid ""
+"The specified farm \"%(farm)s\" is not configured as farm with "
+"\"%(animal_type)s\" for the specie \"%(specie)s\"."
+msgstr ""
+"La granja \"%(farm)s\" no està configurada per al tipus d'animal "
+"\"%(animal_type)s\" de l'espècie \"%(specie)s\"."
+
+msgctxt "model:ir.message,text:animal_not_in_location"
+msgid ""
+"The event of animal \"%(animal)s\" is trying to move it from location "
+"\"%(from_location)s\" but it isn't there at \"%(timestamp)s\"."
+msgstr ""
+"No es pot traslladar l'animal \"%(animal)s\" des de la ubicació "
+"\"%(from_location)s\" perquè no hi era en el moment indicat (%(timestamp)s)."
+
+msgctxt "model:ir.message,text:birthdate_after_arrival"
+msgid "Birthdate \"%(birth)s\" can not be after arrival date \"%(arrival)s\""
+msgstr ""
+"La data de naixement \"%(birth)s\" no pot ser posterior a la data d'arribada"
+" \"%(arrival)s\"."
+
+msgctxt "model:ir.message,text:check_dose_quantity_positive"
+msgid ""
+"In Semen Extraction Doses, the Quantity must be positive (greater than 0)."
+msgstr ""
+"La quantitat de dosis d'una extracció de semen ha de ser superior a 0."
+
+msgctxt "model:ir.message,text:check_farrowing_live_positive"
+msgid "The value of \"Live\" must to be positive."
+msgstr "El valor de \"Vius\" ha de ser positiu."
+
+msgctxt "model:ir.message,text:check_farrowing_mummified_positive"
+msgid "The value of \"Mummified\" must to be positive."
+msgstr "El valor de \"Momificats\" ha de ser positiu."
+
+msgctxt "model:ir.message,text:check_farrowing_stillborn_positive"
+msgid "The value of \"Stillborn\" must to be positive."
+msgstr "El valor de «Nascuts morts» ha de ser positiu."
+
+msgctxt "model:ir.message,text:check_feed_quantity_non_zero"
+msgid "In Feed Events, the quantity can't be zero."
+msgstr ""
+"En els esdeveniments de consum de pinso, la quantitat no pot ser zero."
+
+msgctxt "model:ir.message,text:check_feed_quantity_one_for_animals"
+msgid "In Feed Events, the quantity must be 1 for Animals (not Groups)."
+msgstr ""
+"En els esdeveniments de consum de pinso, la quantitat ha de ser 1 per als "
+"animals individuals. Això no s'aplica als grups."
+
+msgctxt "model:ir.message,text:check_feed_quantity_positive"
+msgid "In Feed Events, the quantity must be positive (greater or equal to 1)."
+msgstr ""
+"En els esdeveniments de consum de pinso, la quantitat ha de ser igual o "
+"superior a 1."
+
+msgctxt "model:ir.message,text:check_medication_quantity_non_zero"
+msgid "In Medication Events, the quantity can't be zero."
+msgstr "En les medicacions, la quantitat no pot ser zero."
+
+msgctxt "model:ir.message,text:check_medication_quantity_one_for_animals"
+msgid "In Medication Events, the quantity must be 1 for Animals (not Groups)."
+msgstr ""
+"En les medicacions, la quantitat ha de ser 1 per als animals individuals. "
+"Això no s'aplica als grups."
+
+msgctxt "model:ir.message,text:check_medication_quantity_positive"
+msgid ""
+"In Medication Events, the quantity must be positive (greater or equal to 1)."
+msgstr "En les medicacions, la quantitat ha de ser igual o superior a 1."
+
+msgctxt "model:ir.message,text:check_move_quantity_non_zero"
+msgid "In Move Events, the quantity can't be zero."
+msgstr "En els moviments, la quantitat no pot ser zero."
+
+msgctxt "model:ir.message,text:check_move_quantity_one_for_animals"
+msgid "In Move Events, the quantity must be 1 for Animals (not Groups)."
+msgstr ""
+"En els moviments, la quantitat ha de ser 1 per als animals individuals. Això"
+" no s'aplica als grups."
+
+msgctxt "model:ir.message,text:check_move_weight_positive"
+msgid "In Move Events, the weight must be positive (greater or equal to 1)."
+msgstr "En els moviments, el pes ha de ser igual o superior a 1."
+
+msgctxt "model:ir.message,text:check_removal_quantity_one_for_animals"
+msgid "In Removal Events, the quantity must be 1 for Animals (not Groups)."
+msgstr ""
+"En les baixes, la quantitat ha de ser 1 per als animals individuals. Això no"
+" s'aplica als grups."
+
+msgctxt "model:ir.message,text:check_removal_quantity_positive"
+msgid ""
+"In Removal Events, the quantity must be positive (greater or equal to 1."
+msgstr "En les baixes, la quantitat ha de ser igual o superior a 1."
+
+msgctxt "model:ir.message,text:check_semen_extraction_quantity_positive"
+msgid ""
+"In Semen Extraction Events, the quantity must be positive (greater or equal "
+"to 1."
+msgstr ""
+"En les extraccions de semen, la quantitat ha de ser igual o superior a 1."
+
+msgctxt "model:ir.message,text:check_transformation_quantity_one_for_animals"
+msgid ""
+"In Transformation Events, the quantity must be 1 for Animals (not Groups)."
+msgstr ""
+"En les transformacions, la quantitat ha de ser 1 per als animals "
+"individuals. Això no s'aplica als grups."
+
+msgctxt "model:ir.message,text:cycle_invalid_date"
+msgid "The date of the cycle is before the one of the precious cycle."
+msgstr "La data del cicle és anterior a la del cicle precedent."
+
+msgctxt "model:ir.message,text:dose_already_defined"
+msgid ""
+"The semen extraction event \"%(event)s\" already has defined doses.\n"
+"Please empty the list before click to calculate them by the system."
+msgstr ""
+"L'extracció de semen \"%(event)s\" ja té dosis definides.\n"
+"Buida la llista abans de demanar al sistema que les calculi."
+
+msgctxt "model:ir.message,text:dose_event_bom_unique"
+msgid "In Semen Extraction Doses, the Container must be unique in a event."
+msgstr ""
+"No es pot repetir l'envàs en les línies de dosis d'una mateixa extracció de "
+"semen."
+
+msgctxt "model:ir.message,text:dose_line_unique"
+msgid "In Semen Extraction Doses, the Line Num. must be unique in a event."
+msgstr ""
+"No es pot repetir el número de línia en les dosis d'una mateixa extracció de"
+" semen."
+
+msgctxt "model:ir.message,text:dose_not_in_farm"
+msgid ""
+"There isn't any unit of dose \"%(dose)s\" selected in the insemination event"
+" \"%(event)s\" in the farm \"%(farm)s\" at \"%(timestamp)s\"."
+msgstr ""
+"No hi ha cap unitat disponible de la dosi \"%(dose)s\" seleccionada per a la"
+" inseminació \"%(event)s\" a la granja \"%(farm)s\" en el moment indicat "
+"(%(timestamp)s)."
+
+msgctxt "model:ir.message,text:duplicate_animal"
+msgid ""
+"A female animal with the same number (%(number)s) already exists in this "
+"farm."
+msgstr ""
+"Ja hi ha una femella amb el mateix número (%(number)s) en aquesta granja."
+
+msgctxt "model:ir.message,text:event_order_name_unique"
+msgid "The Reference of the Event Order must be unique."
+msgstr "La referència de l'ordre d'esdeveniments ha de ser única."
+
+msgctxt "model:ir.message,text:event_order_reference_required"
+msgid "The Reference of the Event Order is required."
+msgstr "La referència de l'ordre d'esdeveniments és obligatòria."
+
+msgctxt "model:ir.message,text:event_without_dead_nor_live"
+msgid ""
+"The farrowing event \"%(event)s\" has 0 in Dead and Live. It has to have "
+"some unit in some of these fields."
+msgstr ""
+"Al part \"%(event)s\" hi ha 0 nascuts vius i 0 nascuts morts. Almenys una "
+"d'aquestes quantitats ha de ser superior a zero."
+
+msgctxt "model:ir.message,text:exists_later_real_inventories"
+msgid ""
+"There are real inventories after the provisional inventory \"%(inventory)s\""
+" you are trying to confirm."
+msgstr ""
+"Hi ha inventaris reals posteriors a l'inventari provisional "
+"\"%(inventory)s\" que vols confirmar."
+
+msgctxt "model:ir.message,text:farrowing_animal_group_unique"
+msgid "The Animal Group must be unique."
+msgstr "El grup d'animals ha de ser únic."
+
+msgctxt "model:ir.message,text:farrowing_before_insemination"
+msgid ""
+"Farrowing date \"%(farrowing)s\" on line \"%(line)s\" can not be before "
+"insemination date \"%(insemination)s\"."
+msgstr ""
+"La data de part \"%(farrowing)s\" de la línia \"%(line)s\" no pot ser "
+"anterior a la data d'inseminació \"%(insemination)s\"."
+
+msgctxt "model:ir.message,text:farrowing_cycle_unique"
+msgid "The Female Cycle must be unique."
+msgstr "El cicle de la femella ha de ser únic."
+
+msgctxt "model:ir.message,text:farrowing_event_unique"
+msgid "The Farrowing Event must be unique."
+msgstr "L'esdeveniment de part ha de ser únic."
+
+msgctxt "model:ir.message,text:farrowing_group_not_in_location"
+msgid ""
+"The farrowing group of foster event \"%(event)s\" doesn't have %(quantity)s "
+"units in location \"%(location)s\" at \"%(timestamp)s\"."
+msgstr ""
+"En l'adopció \"%(event)s\", el grup de cries del part no disposa de "
+"%(quantity)s animals a la ubicació \"%(location)s\" en el moment indicat "
+"(%(timestamp)s)."
+
+msgctxt "model:ir.message,text:greather_than_zero"
+msgid ""
+"Live, stillborn, muffied and weaned quantity on line \"%(line)s\" must be "
+"grether than zero."
+msgstr ""
+"Les quantitats de vius, nascuts morts, momificats i deslletats de la línia "
+"\"%(line)s\" han de ser més grans que zero."
+
+msgctxt "model:ir.message,text:group_no_farm_specie_farm_line_available"
+msgid ""
+"The specified farm \"%(farm)s\" is not configured as farm with groups for "
+"the specie \"%(specie)s\"."
+msgstr ""
+"La granja \"%(farm)s\" no està configurada per a grups de l'espècie "
+"\"%(specie)s\"."
+
+msgctxt "model:ir.message,text:group_not_in_location"
+msgid ""
+"The event of group \"%(group)s\" is trying to move \"%(quantity)s\" animals "
+"from location \"%(from_location)s\" but there isn't enough there at "
+"\"%(timestamp)s\"."
+msgstr ""
+"No es poden traslladar %(quantity)s animals del grup \"%(group)s\" des de la"
+" ubicació \"%(from_location)s\" perquè no n'hi havia prou en el moment "
+"indicat (%(timestamp)s)."
+
+msgctxt "model:ir.message,text:incompatible_animal_and_event_type"
+msgid "The Animal and Event Type of Event Order \"%(order)s\" are incompatibles."
+msgstr ""
+"El tipus d'animal i el tipus d'esdeveniment de l'ordre \"%(order)s\" són "
+"incompatibles."
+
+msgctxt "model:ir.message,text:incorrect_quantity"
+msgid ""
+"The entered quantity is incorrect, the maximum allowed quantity is: "
+"%(quantity)s"
+msgstr ""
+"La quantitat introduïda no és correcta. El màxim permès és %(quantity)s."
+
+msgctxt "model:ir.message,text:insemination_before_arrival"
+msgid ""
+"Insemination date \"%(insemination)s\" on line \"%(line)s\" can not be "
+"before arrival date \"%(arrival)s\"."
+msgstr ""
+"La data d'inseminació \"%(insemination)s\" de la línia \"%(line)s\" no pot "
+"ser anterior a la data d'arribada \"%(arrival)s\"."
+
+msgctxt "model:ir.message,text:invalid_animal_destination"
+msgid ""
+"The event \"%(event)s\" is trying to move the animal \"%(animal)s\" to "
+"location \"%(location)s\", but the location's warehouse is not configured as"
+" a farm for this kind of animals."
+msgstr ""
+"L'esdeveniment \"%(event)s\" no pot traslladar l'animal \"%(animal)s\" a la "
+"ubicació \"%(location)s\" perquè el magatzem de destinació no està "
+"configurat com a granja per a aquest tipus d'animal."
+
+msgctxt "model:ir.message,text:invalid_group_destination"
+msgid ""
+"The event \"%(event)s\" is trying to move the group \"%(group)s\" to "
+"location \"%(location)s\", but the location's warehouse is not configured as"
+" a farm for this kind of animals."
+msgstr ""
+"L'esdeveniment \"%(event)s\" no pot traslladar el grup \"%(group)s\" a la "
+"ubicació \"%(location)s\" perquè el magatzem de destinació no està "
+"configurat com a granja per a aquest tipus d'animal."
+
+msgctxt "model:ir.message,text:invalid_inventory_date"
+msgid ""
+"The date of feed inventory \"%(inventory)s\" is too soon. This should be at "
+"least two days after the previous inventory to have enough data."
+msgstr ""
+"Per disposar de prou dades, cal que passin almenys dos dies entre "
+"l'inventari anterior i l'inventari de pinso \"%(inventory)s\"."
+
+msgctxt "model:ir.message,text:invalid_inventory_quantity"
+msgid ""
+"The quantity specified in feed inventory \"%(inventory)s\" is not correct.\n"
+"The current stock of this silo is %(curr_qty)s. The quantity in the inventory must to be less than the current stock."
+msgstr ""
+"La quantitat especificada a l'inventari de pinso \"%(inventory)s\" no és correcta.\n"
+"L'estoc actual d'aquesta sitja és %(curr_qty)s. La quantitat de l'inventari ha de ser inferior a l'estoc actual."
+
+msgctxt "model:ir.message,text:invalid_reclassification_product"
+msgid ""
+"In reclassification event \"%(event)s\", the product \"%(product)s\" is "
+"already set to the animal"
+msgstr ""
+"En la reclassificació \"%(event)s\", el producte \"%(product)s\" ja està "
+"assignat a l'animal."
+
+msgctxt "model:ir.message,text:invalid_state_to_delete"
+msgid "The event \"%(event)s\" can't be deleted because is not in \"Draft\" state."
+msgstr ""
+"No es pot eliminar l'esdeveniment \"%(event)s\" perquè no està en estat "
+"«Esborrany»."
+
+msgctxt "model:ir.message,text:inventory_invalid_state_to_delete"
+msgid ""
+"The inventory \"%(inventory)s\" can't be deleted because is not in \"Draft\""
+" or \"Cancelled\" state."
+msgstr ""
+"No es pot eliminar l'inventari \"%(inventory)s\" perquè no està en estat "
+"«Esborrany» ni «Cancel·lat»."
+
+msgctxt "model:ir.message,text:location_without_warehouse"
+msgid "The location \"%(location)s\" don't have a warehouse."
+msgstr "La ubicació \"%(location)s\" no té cap magatzem assignat."
+
+msgctxt "model:ir.message,text:missing_previous_inventory"
+msgid ""
+"There isn't any Feed Inventory before the feed provisional inventory "
+"\"%(inventory)s\" you are trying to confirm."
+msgstr ""
+"No hi ha cap inventari de pinso anterior a l'inventari provisional "
+"\"%(inventory)s\" que vols confirmar."
+
+msgctxt "model:ir.message,text:missing_production_location"
+msgid ""
+"The warehouse location \"%(location)s\" doesn't have set production "
+"location, but it is required to create the arrival stock move for a new "
+"animal."
+msgstr ""
+"Cal definir la ubicació de producció del magatzem \"%(location)s\" per crear"
+" el moviment d'entrada d'un animal nou."
+
+msgctxt "model:ir.message,text:missing_quality_template_for_semen"
+msgid "Missing Quality Template for product \"%(product)s\"."
+msgstr "Falta la plantilla de qualitat del producte \"%(product)s\"."
+
+msgctxt "model:ir.message,text:missing_semen_input"
+msgid ""
+"The Semen Dose BOM \"%(bom)s\" doesn't have any input for the Specie's Semen"
+" Product."
+msgstr ""
+"La llista de materials \"%(bom)s\" de la dosi de semen no té cap entrada per"
+" al producte de semen de l'espècie."
+
+msgctxt "model:ir.message,text:missing_supplier_location"
+msgid ""
+"Supplier Location of company's party \"%(party)s\" is empty but it is "
+"required to create the arrival stock move for a new animal/group."
+msgstr ""
+"Cal definir la ubicació de proveïdor del tercer de l'empresa \"%(party)s\" "
+"per crear el moviment d'entrada d'un animal o grup nou."
+
+msgctxt "model:ir.message,text:missing_weaning"
+msgid "Line \"%(line)s\" misses its weaning event."
+msgstr "Falta l'esdeveniment de deslletament de la línia \"%(line)s\"."
+
+msgctxt "model:ir.message,text:more_fostered_than_live"
+msgid "On line \"%(line)s\" there are more fostered animals than live."
+msgstr "A la línia \"%(line)s\" hi ha més animals donats en adopció que vius."
+
+msgctxt "model:ir.message,text:more_semen_in_doses_than_produced"
+msgid ""
+"The sum of semen quantity in the doses of semen extraction event "
+"\"%(event)s\" is greater than the semen produced quantity."
+msgstr ""
+"La quantitat total de semen de les dosis de l'extracció \"%(event)s\" supera"
+" la quantitat produïda."
+
+msgctxt "model:ir.message,text:more_weaned_than_live"
+msgid "On line \"%(line)s\" there are more weaned animals than live."
+msgstr "A la línia \"%(line)s\" hi ha més animals deslletats que vius."
+
+msgctxt "model:ir.message,text:no_animal_type_enabled"
+msgid ""
+"The action \"Create menus and actions\" has been launched for the specie "
+"\"%(specie)s\" but it does not have any animal type enabled."
+msgstr ""
+"S'ha executat l'acció \"Crea menús i accions\" per a l'espècie "
+"\"%(specie)s\" però no té cap tipus d'animal activat."
+
+msgctxt "model:ir.message,text:no_animals_in_inventory_destinations"
+msgid ""
+"There hasn't been any animal in destination locations of Feed Inventory "
+"\"%(inventory)s\" since %(start_date)s to inventory's date."
+msgstr ""
+"No hi ha hagut cap animal a les ubicacions de destinació de l'inventari de "
+"pinso \"%(inventory)s\" des de %(start_date)s fins a la data de l'inventari."
+
+msgctxt "model:ir.message,text:no_doses_on_validate"
+msgid ""
+"The semen extraction event \"%(event)s\" doesn't have any produced dose defined.\n"
+"It can't be validated."
+msgstr ""
+"L'extracció de semen \"%(event)s\" no té cap dosi produïda definida.\n"
+"No es pot validar."
+
+msgctxt "model:ir.message,text:no_farm_specie_farm_line_available"
+msgid ""
+"The specified farm \"%(farm)s\" is not configured as farm with "
+"\"%(animal_type)s\" for the specie \"%(specie)s\"."
+msgstr ""
+"La granja \"%(farm)s\" no està configurada per al tipus d'animal "
+"\"%(animal_type)s\" de l'espècie \"%(specie)s\"."
+
+msgctxt "model:ir.message,text:no_product_in_specie"
+msgid ""
+"The required product \"%(product_field)s\" is not set in the farm "
+"\"%(farm)s\"."
+msgstr ""
+"El producte requerit \"%(product_field)s\" no s'ha definit per a la granja "
+"\"%(farm)s\"."
+
+msgctxt "model:ir.message,text:no_sequence_in_farm_line"
+msgid ""
+"The required sequence \"%(sequence_field)s\" is not set in the farm line "
+"\"%(farm_line)s\"."
+msgstr ""
+"Falta la seqüència obligatòria \"%(sequence_field)s\" a la línia de granja "
+"\"%(farm_line)s\"."
+
+msgctxt "model:ir.message,text:no_set_draft_semen_extraction_test"
+msgid ""
+"The quality test \"%(test)s\" can't be set to \"Draft\" because it is "
+"related to a validated semen extraction event."
+msgstr ""
+"No es pot tornar la prova de qualitat \"%(test)s\" a l'estat «Esborrany» "
+"perquè està vinculada a una extracció de semen validada."
+
+msgctxt "model:ir.message,text:not_enough_feed_lot"
+msgid ""
+"The medication event \"%(event)s\" is trying to move %(quantity)s of lot "
+"\"%(lot)s\" from silo \"%(location)s\" but there is not enough quantity "
+"there at \"%(timestamp)s\"."
+msgstr ""
+"Per a la medicació \"%(event)s\" cal retirar %(quantity)s del lot "
+"\"%(lot)s\" de la sitja \"%(location)s\", però no n'hi havia prou en el "
+"moment indicat (%(timestamp)s)."
+
+msgctxt "model:ir.message,text:not_enough_feed_product"
+msgid ""
+"The medication event \"%(event)s\" is trying to move %(quantity)s of product"
+" \"%(product)s\" from silo \"%(location)s\" but there isn't enough quantity "
+"there at \"%(timestamp)s\"."
+msgstr ""
+"Per a la medicació \"%(event)s\" cal retirar %(quantity)s del producte "
+"\"%(product)s\" de la sitja \"%(location)s\", però no n'hi havia prou en el "
+"moment indicat (%(timestamp)s)."
+
+msgctxt "model:ir.message,text:not_farrowing_group"
+msgid "The event \"%(event)s\" has no farrowing group\"."
+msgstr "L'esdeveniment \"%(event)s\" no té grup de part."
+
+msgctxt "model:ir.message,text:pair_farrowing_group_not_in_location"
+msgid ""
+"The farrowing group of the pair female of foster event \"%(event)s\" doesn't"
+" have %(quantity)s units in location \"%(location)s\" at \"%(timestamp)s\"."
+msgstr ""
+"En l'adopció \"%(event)s\", el grup de cries de l'altra femella no disposa "
+"de %(quantity)s animals a la ubicació \"%(location)s\" en el moment indicat "
+"(%(timestamp)s)."
+
+msgctxt "model:ir.message,text:quality_test_not_succeeded"
+msgid ""
+"The Quality Test \"%(test)s\" of semen extraction event \"%(event)s\" did not succeed.\n"
+"Please, check its values and try to it again."
+msgstr ""
+"No s'ha superat la prova de qualitat \"%(test)s\" de l'extracció de semen \"%(event)s\".\n"
+"Revisa els valors i torna-ho a provar."
+
+msgctxt "model:ir.message,text:quality_test_unique"
+msgid "The Quality Test must be unique."
+msgstr "La prova de qualitat ha de ser única."
+
+msgctxt "model:ir.message,text:related_stock_moves"
+msgid ""
+"Reclassification Event \"%(event)s\" already has the related stock moves: "
+"IN: \"%(in_move)s\", OUT: \"%(out_move)s\""
+msgstr ""
+"La reclassificació \"%(event)s\" ja té associats el moviment d'entrada "
+"\"%(in_move)s\" i el de sortida \"%(out_move)s\"."
+
+msgctxt "model:ir.message,text:semen_extraction_event_unique"
+msgid "The Semen Extraction Event must be unique."
+msgstr "L'esdeveniment d'extracció de semen ha de ser únic."
+
+msgctxt "model:ir.message,text:semen_invalid_state_to_delete"
+msgid ""
+"The semen extraction dose \"%(dose)s\" can't be deleted because is not in "
+"\"Draft\" state."
+msgstr ""
+"No es pot eliminar la dosi de semen \"%(dose)s\" perquè no està en estat "
+"«Esborrany»."
+
+msgctxt "model:ir.message,text:specie_breed_name_unique"
+msgid "Breed name must be unique per specie."
+msgstr "El nom de la raça ha de ser únic per espècie."
+
+msgctxt "model:ir.message,text:specie_farm_unique"
+msgid "The Farm of Managed Farms of an specie must be unique."
+msgstr ""
+"Cada granja només pot aparèixer un cop a la llista de granges gestionades "
+"d'una espècie."
+
+msgctxt "model:ir.message,text:specie_semen_product_unique"
+msgid "The Semen's Product of the Specie must be unique."
+msgstr "El producte de semen de l'espècie ha de ser únic."
+
+msgctxt "model:ir.message,text:tag_must_be_unique"
+msgid "The Name of the Tag must be unique."
+msgstr "El nom de les etiquetes ha de ser únic."
+
+msgctxt "model:ir.message,text:timestamp_after_start_date"
+msgid "The Timestamp must be after the Start Date"
+msgstr "La data i l'hora han de ser posteriors a la data d'inici."
+
+msgctxt "model:ir.message,text:transformation_quantity_positive"
+msgid ""
+"In Transformation Events, the quantity must be positive (greater or equal to"
+" 1)"
+msgstr "En les transformacions, la quantitat ha de ser igual o superior a 1."
+
+msgctxt "model:ir.message,text:weaning_before_farrowing"
+msgid ""
+"Weaning date \"%(weaning)s\" on line \"%(line)s\" can not be before "
+"farrowing date \"%(farrowing)s\"."
+msgstr ""
+"La data de deslletament \"%(weaning)s\" de la línia \"%(line)s\" no pot ser "
+"anterior a la data de part \"%(farrowing)s\"."
+
+msgctxt "model:ir.message,text:weaning_cycle_unique"
+msgid "The Female Cycle must be unique."
+msgstr "El cicle de la femella ha de ser únic."
+
+msgctxt "model:ir.message,text:weaning_event_unique"
+msgid "The Weaning Event must be unique."
+msgstr "L'esdeveniment de deslletament ha de ser únic."
+
+msgctxt "model:ir.model.button,confirm:validate_abort_event_button"
+msgid "Are you sure to validate this event?"
+msgstr "Segur que vols validar aquest esdeveniment?"
+
+msgctxt "model:ir.model.button,confirm:validate_farrowing_event_button"
+msgid "Are you sure to validate this event?"
+msgstr "Segur que vols validar aquest esdeveniment?"
+
+msgctxt "model:ir.model.button,confirm:validate_feed_event_button"
+msgid "Are you sure to validate this event?"
+msgstr "Segur que vols validar aquest esdeveniment?"
+
+msgctxt "model:ir.model.button,confirm:validate_foster_event_button"
+msgid "Are you sure to validate this event?"
+msgstr "Segur que vols validar aquest esdeveniment?"
+
+msgctxt "model:ir.model.button,confirm:validate_insemination_event_button"
+msgid "Are you sure to validate this event?"
+msgstr "Segur que vols validar aquest esdeveniment?"
+
+msgctxt "model:ir.model.button,confirm:validate_medication_event_button"
+msgid "Are you sure to validate this event?"
+msgstr "Segur que vols validar aquest esdeveniment?"
+
+msgctxt "model:ir.model.button,confirm:validate_move_event_button"
+msgid "Are you sure to validate this event?"
+msgstr "Segur que vols validar aquest esdeveniment?"
+
+msgctxt ""
+"model:ir.model.button,confirm:validate_pregnancy_diagnosis_event_button"
+msgid "Are you sure to validate this event?"
+msgstr "Segur que vols validar aquest esdeveniment?"
+
+msgctxt "model:ir.model.button,confirm:validate_reclassification_event_button"
+msgid "Are you sure to validate this event?"
+msgstr "Segur que vols validar aquest esdeveniment?"
+
+msgctxt "model:ir.model.button,confirm:validate_removal_event_button"
+msgid "Are you sure to validate this event?"
+msgstr "Segur que vols validar aquest esdeveniment?"
+
+msgctxt "model:ir.model.button,confirm:validate_semen_extraction_event_button"
+msgid "Are you sure to validate this event?"
+msgstr "Segur que vols validar aquest esdeveniment?"
+
+msgctxt "model:ir.model.button,confirm:validate_transformation_event_button"
+msgid "Are you sure to validate this event?"
+msgstr "Segur que vols validar aquest esdeveniment?"
+
+msgctxt "model:ir.model.button,confirm:validate_weaning_event_button"
+msgid "Are you sure to validate this event?"
+msgstr "Segur que vols validar aquest esdeveniment?"
+
+msgctxt ""
+"model:ir.model.button,string:calculate_doses_semen_extraction_event_button"
+msgid "Calculate Doses"
+msgstr "Calcula dosis"
+
+msgctxt "model:ir.model.button,string:cancel_farm_event_order_button"
+msgid "Cancel"
+msgstr "Cancel·la"
+
+msgctxt ""
+"model:ir.model.button,string:cancel_feed_provisional_inventory_button"
+msgid "Cancel"
+msgstr "Cancel·la"
+
+msgctxt "model:ir.model.button,string:change_observation_animal_button"
+msgid "Change Cycle Observation"
+msgstr "Canvia l'observació del cicle"
+
+msgctxt "model:ir.model.button,string:confirm_farm_event_order_button"
+msgid "Confirm"
+msgstr "Confirma"
+
+msgctxt "model:ir.model.button,string:confirm_feed_inventory_button"
+msgid "Confirm"
+msgstr "Confirma"
+
+msgctxt ""
+"model:ir.model.button,string:confirm_feed_provisional_inventory_button"
+msgid "Confirm"
+msgstr "Confirma"
+
+msgctxt "model:ir.model.button,string:create_menu_entries_button"
+msgid "Create Menu Entries"
+msgstr "Crea les entrades del menú"
+
+msgctxt "model:ir.model.button,string:draft_abort_event_button"
+msgid "Draft"
+msgstr "Torna a l’esborrany"
+
+msgctxt "model:ir.model.button,string:draft_farm_event_order_button"
+msgid "Draft"
+msgstr "Torna a l’esborrany"
+
+msgctxt "model:ir.model.button,string:draft_farrowing_event_button"
+msgid "Draft"
+msgstr "Torna a l’esborrany"
+
+msgctxt "model:ir.model.button,string:draft_feed_event_button"
+msgid "Draft"
+msgstr "Torna a l’esborrany"
+
+msgctxt "model:ir.model.button,string:draft_feed_provisional_inventory_button"
+msgid "Draft"
+msgstr "Torna a l’esborrany"
+
+msgctxt "model:ir.model.button,string:draft_foster_event_button"
+msgid "Draft"
+msgstr "Torna a l’esborrany"
+
+msgctxt "model:ir.model.button,string:draft_insemination_event_button"
+msgid "Draft"
+msgstr "Torna a l’esborrany"
+
+msgctxt "model:ir.model.button,string:draft_medication_event_button"
+msgid "Draft"
+msgstr "Torna a l’esborrany"
+
+msgctxt "model:ir.model.button,string:draft_move_event_button"
+msgid "Draft"
+msgstr "Torna a l’esborrany"
+
+msgctxt "model:ir.model.button,string:draft_pregnancy_diagnosis_event_button"
+msgid "Draft"
+msgstr "Torna a l’esborrany"
+
+msgctxt "model:ir.model.button,string:draft_reclassification_event_button"
+msgid "Draft"
+msgstr "Torna a l’esborrany"
+
+msgctxt "model:ir.model.button,string:draft_removal_event_button"
+msgid "Draft"
+msgstr "Torna a l’esborrany"
+
+msgctxt "model:ir.model.button,string:draft_semen_extraction_event_button"
+msgid "Draft"
+msgstr "Torna a l’esborrany"
+
+msgctxt "model:ir.model.button,string:draft_transformation_event_button"
+msgid "Draft"
+msgstr "Torna a l’esborrany"
+
+msgctxt "model:ir.model.button,string:draft_weaning_event_button"
+msgid "Draft"
+msgstr "Torna a l’esborrany"
+
+msgctxt "model:ir.model.button,string:validate_abort_event_button"
+msgid "Validate"
+msgstr "Valida"
+
+msgctxt "model:ir.model.button,string:validate_farrowing_event_button"
+msgid "Validate"
+msgstr "Valida"
+
+msgctxt "model:ir.model.button,string:validate_feed_event_button"
+msgid "Validate"
+msgstr "Valida"
+
+msgctxt "model:ir.model.button,string:validate_foster_event_button"
+msgid "Validate"
+msgstr "Valida"
+
+msgctxt "model:ir.model.button,string:validate_insemination_event_button"
+msgid "Validate"
+msgstr "Valida"
+
+msgctxt "model:ir.model.button,string:validate_medication_event_button"
+msgid "Validate"
+msgstr "Valida"
+
+msgctxt "model:ir.model.button,string:validate_move_event_button"
+msgid "Validate"
+msgstr "Valida"
+
+msgctxt ""
+"model:ir.model.button,string:validate_pregnancy_diagnosis_event_button"
+msgid "Validate"
+msgstr "Valida"
+
+msgctxt "model:ir.model.button,string:validate_reclassification_event_button"
+msgid "Validate"
+msgstr "Valida"
+
+msgctxt "model:ir.model.button,string:validate_removal_event_button"
+msgid "Validate"
+msgstr "Valida"
+
+msgctxt "model:ir.model.button,string:validate_semen_extraction_event_button"
+msgid "Validate"
+msgstr "Valida"
+
+msgctxt "model:ir.model.button,string:validate_transformation_event_button"
+msgid "Validate"
+msgstr "Valida"
+
+msgctxt "model:ir.model.button,string:validate_weaning_event_button"
+msgid "Validate"
+msgstr "Valida"
+
+msgctxt "model:ir.ui.menu,name:menu_farm_reclassification_event"
+msgid "Reclassification"
+msgstr "Reclassificació"
+
+msgctxt "model:res.user-stock.location,string:"
+msgid "User - Stock Location"
+msgstr "Usuari - Ubicació"
+
+msgctxt "model:stock.location.silo-stock.location,string:"
+msgid "Stock Location Silo - Stock Location"
+msgstr "Sitja - Ubicació"
+
+msgctxt "model:stock.lot-farm.animal.group,string:"
+msgid "Stock Lot - Farm Animal Group"
+msgstr "Lot - Grup d'animals"
+
+msgctxt "selection:farm.event.order,event_type:"
+msgid "Removals"
+msgstr "Baixes"
+
+msgctxt "selection:farm.farrowing.event,produced_animal_type:"
+msgid "Group"
+msgstr "Grup"
+
+msgctxt "selection:farm.farrowing.event,produced_animal_type:"
+msgid "Individual"
+msgstr "Individu"
+
+msgctxt "selection:farm.reclassification.event,animal_type:"
+msgid "Female"
+msgstr "Femella"
+
+msgctxt "selection:farm.reclassification.event,animal_type:"
+msgid "Group"
+msgstr "Grup"
+
+msgctxt "selection:farm.reclassification.event,animal_type:"
+msgid "Individual"
+msgstr "Individu"
+
+msgctxt "selection:farm.reclassification.event,animal_type:"
+msgid "Male"
+msgstr "Mascle"
+
+msgctxt "selection:farm.reclassification.event,state:"
+msgid "Draft"
+msgstr "Esborrany"
+
+msgctxt "selection:farm.reclassification.event,state:"
+msgid "Validated"
+msgstr "Validat"
+
+msgctxt "selection:farm.specie,produced_animal_type:"
+msgid "Group"
+msgstr "Grup"
+
+msgctxt "selection:farm.specie,produced_animal_type:"
+msgid "Individual"
+msgstr "Individu"
+
+msgctxt "selection:farm.weaning.event,produced_animal_type:"
+msgid "Group"
+msgstr "Grup"
+
+msgctxt "selection:farm.weaning.event,produced_animal_type:"
+msgid "Individual"
+msgstr "Individu"
+
+msgctxt "view:farm.animal.cycle.events:"
+msgid "Events"
+msgstr "Esdeveniments"
+
+msgctxt "view:farm.animal.female_cycle:"
+msgid "Observations"
+msgstr "Observacions"
+
+msgctxt "view:farm.animal:"
+msgid "Events"
+msgstr "Esdeveniments"
+
+msgctxt "view:female.cycle.observation.start:"
+msgid "Create Female"
+msgstr "Crea una femella"
+
+msgctxt "wizard_button:female.cycle.observation,start,end:"
+msgid "Cancel"
+msgstr "Cancel·la"
+
+msgctxt "wizard_button:female.cycle.observation,start,result:"
 msgid "Create"
 msgstr "Crea"
